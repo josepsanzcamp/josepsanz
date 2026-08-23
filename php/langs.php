@@ -47,7 +47,7 @@ $labels = [
                 "description" => "SaltOS es la solución de gestión empresarial (CRM + ERP) 100% software libre bajo licencia GPL-3.0. La versión 4 es la reescritura modular actual: backend en PHP, frontend en JavaScript, control total, soporte offline y trazabilidad completa, con acceso vía REST y CLI y definiciones de apps en YAML.",
                 "links" => [
                     "www.saltos.org" => "http://www.saltos.org",
-                    "github.com (v4)" => "https://github.com/josepsanzcamp/SaltOS4",
+                    "github.com" => "https://github.com/josepsanzcamp/SaltOS4",
                     "github.com (v3)" => "https://github.com/josepsanzcamp/SaltOS",
                     "sourceforge.net (v3)" => "https://sourceforge.net/projects/saltos/",
                 ]
@@ -133,7 +133,7 @@ $labels = [
                 "description" => "SaltOS is a 100% free (GPL-3.0) business management solution combining CRM and ERP. Version 4 is the current modular rewrite: PHP backend, JavaScript frontend, full REST/CLI access, YAML-based app definitions, offline support and complete record traceability.",
                 "links" => [
                     "www.saltos.org" => "http://www.saltos.org",
-                    "github.com (v4)" => "https://github.com/josepsanzcamp/SaltOS4",
+                    "github.com" => "https://github.com/josepsanzcamp/SaltOS4",
                     "github.com (v3)" => "https://github.com/josepsanzcamp/SaltOS",
                     "sourceforge.net (v3)" => "https://sourceforge.net/projects/saltos/",
                 ]
@@ -219,7 +219,7 @@ $labels = [
                 "description" => "SaltOS és la solució de gestió empresarial (CRM + ERP) 100% programari lliure sota llicència GPL-3.0. La versió 4 és la reescriptura modular actual: backend en PHP, frontend en JavaScript, control total, suport offline i traçabilitat completa, amb accés via REST i CLI i definicions d'apps en YAML.",
                 "links" => [
                     "www.saltos.org" => "http://www.saltos.org",
-                    "github.com (v4)" => "https://github.com/josepsanzcamp/SaltOS4",
+                    "github.com" => "https://github.com/josepsanzcamp/SaltOS4",
                     "github.com (v3)" => "https://github.com/josepsanzcamp/SaltOS",
                     "sourceforge.net (v3)" => "https://sourceforge.net/projects/saltos/",
                 ]
