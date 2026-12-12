@@ -48,17 +48,17 @@ Desarrollos para entornos GNU/Linux e integración de SaltOS 4 en todas las áre
 ++Profesional independiente (2022-2025)++
 
 Desarrollos para entornos GNU/Linux y evolutivos en los proyectos SaltOS y RhinOS:
-- Evolutivos de RhinOS y SaltOS para su ejecución en las últimas versiones de PHP + actualizaciones de las librerias de terceros.
+- Evolutivos de RhinOS y SaltOS para su ejecución en las últimas versiones de PHP + actualizaciones de las librerías de terceros.
 - Desarrollo del nuevo framework SaltOS 4: backend en PHP, frontend en JavaScript, API basada en peticiones REST y JSON.
 - Migración de SaltOS Server de CentOS 7 a las últimas versiones de Debian.
 
 
 ++AB Custom Transports & Logistics, S.L. (2019-2022)++
 
-Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las areas de negocio:
+Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las áreas de negocio:
 - Aplicación móvil de última milla para los choferes, para operar incluso sin internet.
-- Optimizacion de rutas mediante IA y gestion de citas online.
-- Integración de SaltOS en todas las areas de negocio de la compañía.
+- Optimización de rutas mediante IA y gestion de citas online.
+- Integración de SaltOS en todas las áreas de negocio de la compañía.
 - Conexión de SaltOS con el antiguo ERP de la compañía (SQLServer).
 - Sistemas de reconocimiento de documentación usando OCR, códigos de barra y códigos QR.
 - Automatización de procesos usando sistemas empotrados basados en Raspberry Pi.
@@ -69,8 +69,8 @@ Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las areas 
 Desarrollos para entornos GNU/Linux para control robótico de telescopios:
 - Desarrollo de OpenROCS 2.0 (licencia GPL-3.0), software de control para los telescopios TJO y SQT.
 - Desarrollo del portal www.oadm.cat para la divulgación del TJO, del portal www.ice.csic.es para el ICE y del portal www.ieec.cat para el IEEC.
-- Desarrollo de MUR: software online para el envio de propuestas astronómicas.
-- Fork del proyecto IndiCCD para el control de multiples camaras Andor.
+- Desarrollo de MUR: software online para el envío de propuestas astronómicas.
+- Fork del proyecto IndiCCD para el control de múltiples cámaras Andor.
 - Interfaz y sistema de control para el telescopio SQT, la cámara Allsky y el telescopio IEEC-CSIC.
 
 
@@ -80,7 +80,7 @@ Desarrollos para entornos GNU/Linux, MONO, Firmware, PDAs y WEB:
 - Desarrollo y liberación bajo GPL-3.0 de los proyectos SaltOS y RhinOS.
 - Proyecto para NTE/ESA para hacer el unit-test de una parte del proyecto LISA Pathfinder.
 - Proyecto para el IEEC para hacer mejoras en el proyecto GOLD-RTR (v2 y v3).
-- Multiples proyectos web (portales y tiendas online) para diversos clientes.
+- Múltiples proyectos web (portales y tiendas online) para diversos clientes.
 
 
 ++Enfasystem (2006-2007 en Dept. I+D)++
@@ -113,36 +113,36 @@ Desarrollo de software para entornos UNIX.
 
 Administración de sistemas Unix y Windows
 - Implementación de sistemas de seguridad de redes (SSL)
-- Auditorias de seguridad de los sistemas informáticos del departamento
+- Auditorías de seguridad de los sistemas informáticos del departamento
 - Desarrollo y mantenimiento de la intranet del departamento
 - Desarrollo de software para el Departament de Medi Ambient de la Generalitat de Catalunya (SIGNA y NivAval)
 - Colaboraciones con la asociación WAFAE.
 - Soporte a los usuarios, etc.
 
 
-+Acerca de mi+
++Acerca de mí+
 
 - A lo largo de mi carrera profesional he realizado tareas de I+D+i (Investigación, Desarrollo e Innovación).
-- Llevo 25 años trabajando en entornos Unix y GNU/Linux, he participado en proyectos de automatización de procesos y procesado de datos masivos (OpenROCS, control de motores y telescopios astronómicos), desarrollos de backends y fronends (SaltOS, RhinOS y apps a medida para web y para escritorio) y programación para sistemas empotrados (Altera, Xilinx, Arduino, Raspberry Pi y Trio Motion).
-- En el proyecto empresarial Wide Spectrum Software Solutions, dirigí los proyectos [SaltOS https://github.com/josepsanzcamp/SaltOS/] y [RhinOS https://github.com/josepsanzcamp/RhinOS/], así como su liberación bajo la licencia GPL-3.0, en la actualizad continuo desarrollando en estos proyectos.
+- Llevo 25 años trabajando en entornos Unix y GNU/Linux, he participado en proyectos de automatización de procesos y procesado de datos masivos (OpenROCS, control de motores y telescopios astronómicos), desarrollos de backends y frontends (SaltOS, RhinOS y apps a medida para web y para escritorio) y programación para sistemas empotrados (Altera, Xilinx, Arduino, Raspberry Pi y Trio Motion).
+- En el proyecto empresarial Wide Spectrum Software Solutions, dirigí los proyectos [SaltOS https://github.com/josepsanzcamp/SaltOS/] y [RhinOS https://github.com/josepsanzcamp/RhinOS/], así como su liberación bajo la licencia GPL-3.0, en la actualidad continuo desarrollando en estos proyectos.
 - He sido miembro de la junta directiva de CatPL, asociación de Empresas Catalanas de Software Libre y he impartido charlas sobre software libre.
 - He realizado trabajos en entornos de investigación como el Institut d'Estudis Espacials de Catalunya y la Univ. Politècnica de Catalunya, Dept. de Física Aplicada.
-- En los últimos años he realizado tareas de optimización y automatización de procesos en el sector logístico, usando algoritmos como STRIPS y lenguages como PDDL.
+- En los últimos años he realizado tareas de optimización y automatización de procesos en el sector logístico, usando algoritmos como STRIPS y lenguajes como PDDL.
 - He publicado un repositorio en [github https://github.com/josepsanzcamp/gralla/] con una web de partituras y audios para gralla en [gralla.josepsanz.net https://gralla.josepsanz.net]
-- Tambien he hecho contribuciones en proyectos de software libre como phpMyAdmin, Mroonga, MuseScore, PHP, jQuery-UI, jquery-timepicker, TCPDF, WarnockPDF, root-ro, handsontable, masonry, hhvm, jGrowl, sqlite-for-piwik, webapp-xul-wrapper, php-osx, jsmin-php, jquery-grab-bag, pdf.js, Columnizer-jQuery-Plugin
+- También he hecho contribuciones en proyectos de software libre como phpMyAdmin, Mroonga, MuseScore, PHP, jQuery-UI, jquery-timepicker, TCPDF, WarnockPDF, root-ro, handsontable, masonry, hhvm, jGrowl, sqlite-for-piwik, webapp-xul-wrapper, php-osx, jsmin-php, jquery-grab-bag, pdf.js, Columnizer-jQuery-Plugin
 
 
 +Idiomas+
 
-- Castellano nativo (leido, escrito y hablado).
-- Catalán nativo (nivel C, leido, escrito y hablado).
-- Inglés técnico (nivel medio, leido, escrito y hablado).
+- Castellano nativo (leído, escrito y hablado).
+- Catalán nativo (nivel C, leído, escrito y hablado).
+- Inglés técnico (nivel medio, leído, escrito y hablado).
 
 
 +Palabras clave+
 
 - Sistemas operativos: GNU/Linux, Unix Solaris, HP-UX, Slackware, Centos, Debian, Ubuntu, RedHat, Fedora, LAMP, Microsoft, Raspbian
-- Bases de datos: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB
+- Bases de datos: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite
 - Servicios: Samba, Apache, FTP, HTTP, SSH, Crontab
 - Programación: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, Latex, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
 - Programas: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor
@@ -152,10 +152,10 @@ Administración de sistemas Unix y Windows
 - Logística: CitasWEB, Maps, Rutas, Transfers, Tracking, Última milla, Entregas, Logística inversa, Recogidas, B2B, B2C, C2C, Orders, Parcels, IA, Call Center, ERP, CMS, OCR, QR, Codebar
 - Protocolos: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
 - Integración: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON
-- Tecnologías: Bluetooth, GPS, Ethernet, GRPS, WIFI, RS232
+- Tecnologías: Bluetooth, GPS, Ethernet, GPRS, WIFI, RS232
 - Calidad: Unit test, Validation test, Cantata, Bazaar, Subversion, Git, phpcs, phpunit, phploc, phpmd, phpdoc
 - Astronomía: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
-- Otros: Reports, Real Time, Osciloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoria, DoS
+- Otros: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoría, DoS
 
 
 [newpage]
@@ -175,7 +175,7 @@ Desarrollos para entornos GNU/Linux e integración de SaltOS 4 en todas las áre
 ++Profesional independiente (2022-2025)++
 
 Desarrollos para entornos GNU/Linux y evolutivos en los proyectos SaltOS y RhinOS:
-- Evolutivos de RhinOS y SaltOS para su ejecución en las últimas versiones de PHP + actualizaciones de las librerias de terceros.
+- Evolutivos de RhinOS y SaltOS para su ejecución en las últimas versiones de PHP + actualizaciones de las librerías de terceros.
 - Desarrollo del nuevo framework SaltOS 4: backend en PHP, frontend en JavaScript, API basada en peticiones REST y JSON.
 - Migración de SaltOS Server de CentOS 7 a las últimas versiones de Debian.
 
@@ -190,10 +190,10 @@ Desarrollos para entornos GNU/Linux y evolutivos en los proyectos SaltOS y RhinO
 
 ++AB Custom Transports & Logistics, S.L. (2019-2022)++
 
-Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las areas de negocio:
+Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las áreas de negocio:
 - Aplicación móvil de última milla para los choferes, para operar incluso sin internet.
-- Optimizacion de rutas mediante IA y gestion de citas online.
-- Integración de SaltOS en todas las areas de negocio de la compañía.
+- Optimización de rutas mediante IA y gestion de citas online.
+- Integración de SaltOS en todas las áreas de negocio de la compañía.
 - Conexión de SaltOS con el antiguo ERP de la compañía (SQLServer).
 - Sistemas de reconocimiento de documentación usando OCR, códigos de barra y códigos QR.
 - Automatización de procesos usando sistemas empotrados basados en Raspberry Pi.
@@ -202,13 +202,13 @@ Desarrollos para entornos GNU/Linux y integración de SaltOS en todas las areas 
 +++Proyecto aplicación móvil de última milla+++
 
 Desarrollar aplicación que funcione en móviles para que el chofer pueda hacer el servicio de última milla:
-- La aplicación funciona con conexión a internet solo para la carga de datos, despues puede funcionar sin internet
-- El envio de información a la base se realiza de forma asincrona cuando hay conexión a internet.
-- No requiere instalación, es un webapp 100% funcional offline usando tecnicas de control de cache y local storage.
-- Envio de la ruta al dispositivo del chofer usando email y/o SMS.
+- La aplicación funciona con conexión a internet solo para la carga de datos, después puede funcionar sin internet
+- El envío de información a la base se realiza de forma asincrona cuando hay conexión a internet.
+- No requiere instalación, es un webapp 100% funcional offline usando técnicas de control de cache y local storage.
+- Envío de la ruta al dispositivo del chofer usando email y/o SMS.
 - control de la llegada del chofer a la base y la carga del camión antes de iniciar la rutas.
-- Envio de avisos automáticos a los destinatarios antes de ir a cada servicio.
-- Control de la llegada, salida, estado de la entrega, envio de fotos, comentarios, todo esto por expedición y/o por bulto.
+- Envío de avisos automáticos a los destinatarios antes de ir a cada servicio.
+- Control de la llegada, salida, estado de la entrega, envío de fotos, comentarios, todo esto por expedición y/o por bulto.
 
 
 [images/proyecto_aplicacion_movil_ultima_milla.jpg]
@@ -220,7 +220,7 @@ Desarrollo del conjunto de aplicaciones para que los destinatarios puedan concer
 - Programación de las aplicaciones de expediciones, rutas y call center.
 - Definición de los extras como festividades, tipos de servicios, transfers, configuración genérica, ...
 - Integración de la app de concertación de citas con la web de la compañía.
-- Programar el envio de comunicaciones mediante correos electrónicos y SMSs a los destinatarios.
+- Programar el envío de comunicaciones mediante correos electrónicos y SMSs a los destinatarios.
 - Generación de etiquetas, albaranes y hojas de rutas para los almacenes y los dept. de tráfico.
 
 
@@ -244,9 +244,9 @@ Desarrollo de un pack basado en impresora de etiquetas + Raspberry Pi para uso r
 
 [images/proyecto_impresoras_etiquetas_mediante_raspverry_pi2.jpg]
 
-+++Proyecto replica SQLServer en MariaDB+++
++++Proyecto réplica SQLServer en MariaDB+++
 
-Tener una replica del SQLServer en MariaDB para facilitar las consultas desde SaltOS:
+Tener una réplica del SQLServer en MariaDB para facilitar las consultas desde SaltOS:
 - Desarrollar un driver en SaltOS para acceder a SQLServer.
 - Programar sistema para la inicialización de las tablas deseadas.
 - Programar control de las tablas para detectar inserts, updates y deletes en el SQLServer.
@@ -277,8 +277,8 @@ Sistema que permita la integración de los clientes con la importación genéric
 Desarrollos para entornos GNU/Linux para control robótico de telescopios:
 - Desarrollo de OpenROCS 2.0 (licencia GPL-3.0), el software de control para los telescopios TJO y SQT.
 - Desarrollo del portal www.oadm.cat para la divulgación del TJO, del portal www.ice.csic.es para el ICE y del portal www.ieec.cat para el IEEC.
-- Desarrollo de MUR: software online para el envio de propuestas astronómicas.
-- Fork del proyecto IndiCCD para el control de multiples camaras Andor.
+- Desarrollo de MUR: software online para el envío de propuestas astronómicas.
+- Fork del proyecto IndiCCD para el control de múltiples cámaras Andor.
 - Interfaz y sistema de control para el telescopio SQT, la cámara Allsky y el telescopio IEEC-CSIC.
 
 
@@ -346,14 +346,14 @@ Proyecto para automatizar el telescopio astronómico SQT:
 +++Proyecto driver IndiCCD+++
 
 Fork del proyecto XmCCD v.4.2.1:
-- Mejoras en el control de camaras (indiccd).
-- Soporte para camaras Andor y Finger Lakes Instruments.
-- Soporte para control simultaneo de multiples camaras.
+- Mejoras en el control de cámaras (indiccd).
+- Soporte para cámaras Andor y Finger Lakes Instruments.
+- Soporte para control simultaneo de múltiples cámaras.
 
 
 +++Proyecto MUR+++
 
-Proyecto para la publicación de una aplicación online que permita el envio de propuestas de observación astronómicas.
+Proyecto para la publicación de una aplicación online que permita el envío de propuestas de observación astronómicas.
 - Diseño y implementación de un portal web corporativo con zona privada y roles de usuario.
 - Crear modelo de broadcasting de las webcams del OAdM (usando VLC) para evitar DoS.
 - Especificación del modelo de datos para guardar los datos de las diferentes fases de una propuesta.
@@ -367,8 +367,8 @@ Proyecto para la publicación de una aplicación online que permita el envio de 
 +++Proyecto OAdM/TJO+++
 
 Mejoras en la infraestructura, así como en las diferentes partes de software que intervienen:
-- Auditoria y puesta en marcha del software PbCdlComm para la recolección de datos de la weather station del SMC.
-- Programación de drivers para la comunicacion con equipos hardware:
+- Auditoría y puesta en marcha del software PbCdlComm para la recolección de datos de la weather station del SMC.
+- Programación de drivers para la comunicación con equipos hardware:
   - DAVIS Weather station.
   - Previstorm.
   - Boltwood Cloud Sensor II (using the BWCloudSensorII code).
@@ -405,7 +405,7 @@ Desarrollos para entornos GNU/Linux, MONO, Firmware, PDAs y WEB:
 - Desarrollo y liberación bajo GPL-3.0 de los proyectos SaltOS y RhinOS.
 - Proyecto para NTE/ESA para hacer el unit-test de una parte del proyecto LISA Pathfinder.
 - Proyecto para el IEEC para hacer mejoras en el proyecto GOLD-RTR (v2 y v3).
-- Multiples proyectos web (portales y tiendas online) para diversos clientes.
+- Múltiples proyectos web (portales y tiendas online) para diversos clientes.
 
 
 +++NTE/ESA - Proyecto LTPS+++
@@ -470,7 +470,7 @@ Mejoras funcionales proyecto Punto 2.
 
 Aplicación para uso en dispositivos móviles de gestión de procesos:
 - Integración de lector RFID para lectura de tags pasivos.
-- Modos de trabajo con redes GRPS y WIFI y conectividad con sistemas desktop.
+- Modos de trabajo con redes GPRS y WIFI y conectividad con sistemas desktop.
 - Aplicación de escritorio para sincronización de datos
 
 
@@ -531,7 +531,7 @@ Proyecto de desarrollo de software para sistema empotrado
 - Routing de comunicaciones ethernet a bajo nivel (raw data)
 
 
-+++RETEVISION - Auditoria TRACEBOX+++
++++RETEVISION - Auditoría TRACEBOX+++
 
 Auditar un software desarrollado por HYR llamado TraceBox que ha sido personalizado para dar servicio a un cliente de Abertis Telecom:
 - Detectar la causa de los problemas de error en el streaming de video.
@@ -593,7 +593,7 @@ Desarrollo de su portal corporativo y intranet
 - Sistema de reservas online
 
 
-+++Portal web Escola d'Hosteleria de Castelldefels+++
++++Portal web Escola d'Hostaleria de Castelldefels+++
 
 Desarrollo de su portal corporativo y intranet
 
@@ -605,7 +605,7 @@ Varias aplicaciones online:
 - Desarrollo de su portal corporativo, tienda y intranet
 - Sistema de importación de datos masivos
 - Sistema de envío de mailings masivos
-- Gestión personalizada de los gastos de envio
+- Gestión personalizada de los gastos de envío
 
 
 [images/tienda_online_tu_tienda_de_videojuegos_com.jpg]
@@ -621,66 +621,66 @@ Desarrollos para entornos WEB basados en LAMP (Linux+Apache+MySQL+PHP):
 
 +++Proyecto ADMIN (www.saltos.org/rhinos)+++
 
-Gestor de contenidos dinamico para aplicaciones on-line
+Gestor de contenidos dinámico para aplicaciones on-line
 - Uso de software GPL como TinyMCE y otros
 
 
 +++Proyecto Mecano WEB (www.saltos.org/rhinos)+++
 
-Sistema para generar webs dinamicas con las siguientes características:
-- Programación usando arquitectura multinivel (plantillas y codigo)
-- Diseño e implementacion del lenguaje de alto nivel
-- Generacion de thumbs en tiempo real (imagenes)
-- Generacion de contenidos multimedia en tiempo real (audio)
-- Generacion de documentacion en tiempo real (PDF)
+Sistema para generar webs dinámicas con las siguientes características:
+- Programación usando arquitectura multinivel (plantillas y código)
+- Diseño e implementación del lenguaje de alto nivel
+- Generación de thumbs en tiempo real (imagenes)
+- Generación de contenidos multimedia en tiempo real (audio)
+- Generación de documentación en tiempo real (PDF)
 
 
 +++Proyecto DBMailer (www.saltos.org/rhinos)+++
 
-Sistema para envio masivo de correos electronicos
+Sistema para envío masivo de correos electrónicos
 - Control mediante base de datos
 - Panel de control para mantenimiento
-- Control mediante crontab para deteccion de errores y caidas del sistema
+- Control mediante crontab para detección de errores y caidas del sistema
 
 
 +++Fundació EXIT - Proyecto portal social+++
 
 Portal de participación social:
 - Analisis y diseño de la base de datos para el proyecto
-- Implementacion del panel de control para administración y coordinación de centro.
-- Cumplimiento de la LOPD (Ley Organica Española de Proteccion de Datos)
-- Control de calidad para los procesos de informacion
+- Implementación del panel de control para administración y coordinación de centro.
+- Cumplimiento de la LOPD (Ley Orgánica Española de Protección de Datos)
+- Control de calidad para los procesos de información
 
 
 +++IEEC - Proyecto GOLD_RTR+++
 
 Software GOLD_RTR para el Institut d'Estudis Espacials de Catalunya:
-- Segmentacion de los ficheros de configuracion
-- Reconfiguracion de las lineas de configuracion según datos GPS
-- Mejoras del interface grafico
+- Segmentación de los ficheros de configuración
+- Reconfiguración de las lineas de configuración según datos GPS
+- Mejoras del interface gráfico
 
 
 +++IEEC - Proyecto PARIS SIGNAL PROCESSOR SUBSYSTEM+++
 
 Programación de un microprocesador NIOS2
-- Diseño e implementacion de un programa para uP NIOS2 de ALTERA
-- Transmision de mas de 4Mbytes/seg usando conexión ethernet (UDP)
-- Parser para evaluacion de comandos y validacion de los mismos
-- Optimizacion de las librerias plugs de ALTERA para mejorar timmings
+- Diseño e implementación de un programa para uP NIOS2 de ALTERA
+- Transmisión de más de 4Mbytes/seg usando conexión ethernet (UDP)
+- Parser para evaluación de comandos y validación de los mismos
+- Optimización de las librerías plugs de ALTERA para mejorar timmings
 - Control mediante osciloscopio digital para controlar timmings y garantizar el correcto funcionamiento
 
 
-Programación de un software sobre GNU/Linux para recepcion de tramas UDP
-- Diseño e implementacion de un programa para recepcion de tramas UDP
-- Validacion de las tramas y chequeo de integridad de las mismas
+Programación de un software sobre GNU/Linux para recepción de tramas UDP
+- Diseño e implementación de un programa para recepción de tramas UDP
+- Validación de las tramas y chequeo de integridad de las mismas
 - Guardado de datos en disco local a alta velocidad (usando tecnología DMA)
 
 
-Administracion de sistemas para equipo de recepcion de datos
-- Instalacion de GNU/Linux Slackware 11.0
-- Configuracion del sistema (quitar procesos innecesarios)
-- Instalacion del software de recepcion de tramas UDP
-- Calibracion empirica y documento de certificacion de resultados
+Administración de sistemas para equipo de recepción de datos
+- Instalación de GNU/Linux Slackware 11.0
+- Configuración del sistema (quitar procesos innecesarios)
+- Instalación del software de recepción de tramas UDP
+- Calibración empírica y documento de certificación de resultados
 
 
 ++Ingeniería de la Información, IN2 (2005-2006 como jefe de equipo)++
@@ -698,7 +698,7 @@ Sistema para captura y control de comunicaciones para la red TETRA
 - Uso del software Snort para captura de tramas IP
 - Shell scripts usando Python
 - Descarga en tiempo real de datos usando protocolos FTP, HTTP
-- Generación de 'reports' usando tecnologias WEB.
+- Generación de 'reports' usando tecnologías WEB.
 
 
 +++Proyecto IVP+++
@@ -706,7 +706,7 @@ Sistema para captura y control de comunicaciones para la red TETRA
 Software para mantenimiento urbano mediante PDA's
 - Uso de EVC++ usando el software de GIS Adobe OnSiteView
 - Comunicación con receptores GPS usando enlaces Bluetooth y NMEA 0183
-- Uso de librerias HP para integración de camara en el software
+- Uso de librerías HP para integración de cámara en el software
 - IO de datos usando XML
 
 
@@ -726,7 +726,7 @@ Software para demostración de explotación de la red TETRA
 - WebService para el módulo BBDD
 - Uso de MySQL para el módulo BBDD
 - Módulo Terminal (emulación de un terminal TETRA)
-- Módulo BBDD (aplicación dinamica definida mediante Wizard)
+- Módulo BBDD (aplicación dinámica definida mediante Wizard)
 - Módulo GIS (programación usando SDK's de TomTom para GPS de red)
 
 
@@ -735,7 +735,7 @@ Software para demostración de explotación de la red TETRA
 Desarrollo de software para migrar aplicaciones de Portal a PHP
 - Programación de mantenimientos de tablas
 - Generación de reports de varios tipos: listados, gráficos, calendarios
-- Conversión de trigger's a codigo PHP
+- Conversión de trigger's a código PHP
 - Uso de AJAX para crear filtros dinámicos
 - Importación y exportación de todos los filtros
 - Uso del SGBD ORACLE
@@ -754,7 +754,7 @@ Desarrollo de software para entornos UNIX.
 Automatización de procesos para el cálculo del Zenith Total Delay
 - Shell scripts usando tcsh, tcl/tk, etc...
 - Descarga en tiempo real de datos usando protocolos FTP, HTTP, SSH
-- Generación de 'reports' usando tecnologias WEB y LaTeX.
+- Generación de 'reports' usando tecnologías WEB y LaTeX.
 - Gestión de procesos sobre el kernel de Linux.
 - Detección de bugs en el sistema de ficheros de Solaris 2.6
 
@@ -779,7 +779,7 @@ Software para calibración del un altimetro del satelite ENVISAT
 +++Intranet del grupo ESTD/IEEC+++
 
 Especificación e implementación del portal online:
-- Usando tecnologias WEB como PHP
+- Usando tecnologías WEB como PHP
 - Autentificación de usuarios
 - Uso de protocolos seguros (SSL) sobre apache
 - Acceso a datos con MySQL y PostgreSQL
@@ -794,7 +794,7 @@ Programación en entornos ALTERA:
 - Especificación de uP's NIOS2 de ALTERA
 - Software para GNU/Linux en C y GTK
 - Desarrollo de protocolos de comunicación sobre UDP/IP
-- Transmision de datos en tiempo real
+- Transmisión de datos en tiempo real
 - Recepción y salvado de datos en tiempo real (12 Mbytes/seg)
 - Sistema de monitorización gráfico en tiempo real
 
@@ -809,7 +809,7 @@ Programación en entornos ALTERA:
 
 Administración de sistemas Unix y Windows
 - Implementación de sistemas de seguridad de redes (SSL)
-- Auditorias de seguridad de los sistemas informáticos del departamento
+- Auditorías de seguridad de los sistemas informáticos del departamento
 - Desarrollo y mantenimiento de la intranet del departamento
 - Desarrollo de software para el Departament de Medi Ambient de la Generalitat de Catalunya (SIGNA y NivAval)
 - Colaboraciones con la asociación WAFAE.

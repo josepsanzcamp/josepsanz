@@ -142,7 +142,7 @@ Administració de sistemes Unix i Windows
 +Paraules clau+
 
 - Sistemes operatius: GNU/Linux, Unix Solaris, HP-UX, Slackware, Centos, Debian, Ubuntu, RedHat, Fedora, LAMP, Microsoft, Raspbian
-- Bases de dades: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB
+- Bases de dades: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite
 - Serveis: Samba, Apache, FTP, HTTP, SSH, Crontab
 - Programació: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, Latex, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
 - Programes: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor
@@ -152,10 +152,10 @@ Administració de sistemes Unix i Windows
 - Logística: CitasWEB, Maps, Rutas, Transfers, Tracking, Última milla, Entregas, Logística inversa, Recogidas, B2B, B2C, C2C, Orders, Parcels, IA, Call Center, ERP, CMS, OCR, QR, Codebar
 - Protocols: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
 - Integració: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON
-- Tecnologies: Bluetooth, GPS, Ethernet, GRPS, WIFI, RS232
+- Tecnologies: Bluetooth, GPS, Ethernet, GPRS, WIFI, RS232
 - Qualitat: Unit test, Validation test, Cantata, Bazaar, Subversion, Git, phpcs, phpunit, phploc, phpmd, phpdoc
 - Astronomia: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
-- Altres: Reports, Real Time, Osciloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoria, DoS
+- Altres: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoria, DoS
 
 
 [newpage]
@@ -204,7 +204,7 @@ Desenvolupaments per a entorns GNU/Linux i integració de SaltOS a totes les àr
 Desenvolupar aplicació que funcioni en mòbils perquè el xofer pugui fer el servei d'última milla:
 - L'aplicació funciona amb connexió a internet només per a la càrrega de dades, després pot funcionar sense internet
 - L'enviament d'informació a la base es fa de manera asincrona quan hi ha connexió a Internet.
-- No requereix instal·lació, és un webapp 100% funcional offline usant tecniques de control de memòria cau i local storage.
+- No requereix instal·lació, és un webapp 100% funcional offline usant tècniques de control de memòria cau i local storage.
 - Enviament de la ruta al dispositiu del xofer usant email i/o SMS.
 - control de l'arribada del xofer a la base i la càrrega del camió abans diniciar les rutes.
 - Enviament d'avisos automàtics als destinataris abans d'anar a cada servei.
@@ -244,7 +244,7 @@ Desenvolupament d'un pack basat en impressora d'etiquetes + Raspberry Pi per a �
 
 [images/proyecto_impresoras_etiquetas_mediante_raspverry_pi2.jpg]
 
-+++Projecte replica SQLServer a MariaDB+++
++++Projecte rèplica SQLServer a MariaDB+++
 
 Tenir una rèplica del SQLServer a MariaDB per facilitar les consultes des de SaltOS:
 - Desenvolupar un driver a SaltOS per accedir a SQLServer.
@@ -470,7 +470,7 @@ Millores funcionals projecte Punt 2.
 
 Aplicació per a ús en dispositius mòbils de gestió de processos:
 - Integració de lector RFID per a lectura de tags passius.
-- Maneres de treball amb xarxes GRPS i WIFI i connectivitat amb sistemes desktop.
+- Maneres de treball amb xarxes GPRS i WIFI i connectivitat amb sistemes desktop.
 - Aplicació d'escriptori per a sincronització de dades
 
 
@@ -815,7 +815,7 @@ Administració de sistemes Unix i Windows
 - Suport als usuaris, etc.
 
 
-+++SIGMA, Sistema Informàtic de Gestio i Modelització Acústica+++
++++SIGMA, Sistema Informàtic de Gestió i Modelització Acústica+++
 
 Projecte d'una aplicació amb entorn gràfic per al càlcul dels nivells de contaminació acústica:
 - Desenvolupar una interfície gràfica fàcil i intuïtiu, en Visual Basic, que proporci a l'usuari tot els elements necessaris per poder generar l'entrada de dades al model.

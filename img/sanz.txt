@@ -1,0 +1,5 @@
+
+cp ../../saltos4_web/web/img/shots/dashboard-light.webp saltos-light.webp
+cp ../../saltos4_web/web/img/shots/dashboard-dark.webp saltos-dark.webp
+
+cp ../../saltos4/code/web/img/logo_blue.svg favicon.svg

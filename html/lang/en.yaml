@@ -1,0 +1,83 @@
+cv: pdf/cv_josep_sanz_english.t2t
+
+meta:
+  title: Josep Sanz Campderrós - Free software developer
+  description: Personal website of Josep Sanz Campderrós, free software developer and creator of SaltOS.
+
+nav:
+  menu: Menu
+  projects: Projects
+  about: About
+  experience: Experience
+  skills: Skills
+  contact: Contact
+  language: Language
+  cv: Download CV
+  mode:
+    auto: Automatic mode
+    light: Light mode
+    dark: Dark mode
+
+hero:
+  role: Full Stack Software Engineer · Airbus DS GEO
+  title: Hi, I'm <em>Josep Sanz</em>.
+  lead: I have been building free software for more than 25 years, from robotic telescope control to business management with SaltOS.
+  contact: Get in touch
+  linux: 25+ years on GNU/Linux
+  saltos: Creator of SaltOS
+  free: Free software
+  sectors:
+    space: Aerospace
+    astro: Robotic astronomy
+    logistics: Logistics
+    business: Business management
+    embedded: Embedded systems
+
+projects:
+  eyebrow: Projects
+  title: What I have built.
+  lead: Free software that is still alive, from business management to robotic observatories.
+  saltos: Free and modular business management suite with CRM, sales, purchases, HR and email. It works offline, keeps the history of every change and grows with declarative apps. It is the evolution of SaltOS, with years of use in real companies.
+  openrocs: Control layer for robotic observatories. It schedules the routine operation to get the most scientific return, and it watches and reacts to situations that put the facility at risk.
+  gralla: Catalog of 250 gralla scores, converted with free software to LilyPond, PDF, MIDI and MP3. The online application is 100% JavaScript.
+  rhinos: Tool to build professional websites, easy to manage without technical knowledge. It was born from the same project as SaltOS and keeps up with the latest PHP releases.
+  shot: SaltOS 4 dashboard
+  more: 'The rest of my open source code is on GitHub: cdesktopenv, covid19, lluisgesa, root-ro, scanner, sqlite-for-piwik and more, with their full history.'
+  github: See on GitHub
+  v3: v3
+
+about:
+  eyebrow: About
+  title: Who I am.
+  lead: Software engineer with a career made of R&amp;D, free software and projects that last.
+
+experience:
+  eyebrow: Experience
+  title: My journey.
+  lead: From the physics lab to the aerospace industry. Tap each stage to see the details.
+  pdf: The full CV, with the details of every project, is available as a PDF.
+
+skills:
+  eyebrow: Skills
+  title: What I work with.
+  lead: Technologies, tools and fields I have worked with over the years.
+
+contact:
+  eyebrow: Contact
+  title: Let's talk.
+  lead: Write to me about a project, a collaboration or just to say hello.
+  name: Name
+  email: Email address
+  phone: Phone
+  message: Message
+  required_name: Please enter your name.
+  required_message: Please enter a message.
+  send: Send
+  sent: Your message has been sent. Thank you!
+  error: It looks like my mail server is not responding. Please try again later.
+  mail: Email
+  github: Code and projects
+  linkedin: Professional profile
+
+footer:
+  copyright: Copyright (c) 2016-2026 Josep Sanz Campderrós

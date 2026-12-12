@@ -1,0 +1,83 @@
+cv: pdf/cv_josep_sanz_spanish.t2t
+
+meta:
+  title: Josep Sanz Campderrós - Desarrollador de software libre
+  description: Página personal de Josep Sanz Campderrós, desarrollador de software libre y creador de SaltOS.
+
+nav:
+  menu: Menú
+  projects: Proyectos
+  about: Sobre mí
+  experience: Experiencia
+  skills: Habilidades
+  contact: Contacto
+  language: Idioma
+  cv: Descargar CV
+  mode:
+    auto: Modo automático
+    light: Modo claro
+    dark: Modo oscuro
+
+hero:
+  role: Full Stack Software Engineer · Airbus DS GEO
+  title: Hola, soy <em>Josep Sanz</em>.
+  lead: Desarrollo software libre desde hace más de 25 años, del control de telescopios robóticos a la gestión empresarial con SaltOS.
+  contact: Contactar
+  linux: 25+ años en GNU/Linux
+  saltos: Creador de SaltOS
+  free: Software libre
+  sectors:
+    space: Aeroespacial
+    astro: Astronomía robótica
+    logistics: Logística
+    business: Gestión empresarial
+    embedded: Sistemas embebidos
+
+projects:
+  eyebrow: Proyectos
+  title: Lo que he construido.
+  lead: Software libre que sigue vivo, de la gestión empresarial a los observatorios robóticos.
+  saltos: Suite de gestión libre y modular con CRM, ventas, compras, RRHH y correo. Funciona sin conexión, guarda el historial de cada cambio y crece con apps declarativas. Es la evolución de SaltOS, con años de uso en empresas reales.
+  openrocs: Capa de control para observatorios robóticos. Planifica la operación rutinaria para sacar el máximo rendimiento científico, y vigila y reacciona ante situaciones que pongan en riesgo la instalación.
+  gralla: Catálogo de 250 partituras para gralla, convertidas con software libre a LilyPond, PDF, MIDI y MP3. La aplicación online es 100% JavaScript.
+  rhinos: Herramienta para crear portales web profesionales, fáciles de administrar sin conocimientos técnicos. Nació del mismo proyecto que SaltOS y sigue al día con las últimas versiones de PHP.
+  shot: Dashboard de SaltOS 4
+  more: 'En GitHub está el resto de mi código abierto: cdesktopenv, covid19, lluisgesa, root-ro, scanner, sqlite-for-piwik y más, con todo su historial.'
+  github: Ver en GitHub
+  v3: v3
+
+about:
+  eyebrow: Sobre mí
+  title: Quién soy.
+  lead: Ingeniero de software con una carrera hecha de I+D+i, software libre y proyectos que duran.
+
+experience:
+  eyebrow: Experiencia
+  title: Mi trayectoria.
+  lead: Del laboratorio de física a la industria aeroespacial. Pulsa en cada etapa para ver el detalle.
+  pdf: El CV completo, con el detalle de cada proyecto, está en PDF.
+
+skills:
+  eyebrow: Habilidades
+  title: Con qué trabajo.
+  lead: Tecnologías, herramientas y ámbitos en los que he trabajado a lo largo de los años.
+
+contact:
+  eyebrow: Contacto
+  title: Hablemos.
+  lead: Escríbeme para un proyecto, una colaboración o simplemente para saludar.
+  name: Nombre
+  email: Correo electrónico
+  phone: Teléfono
+  message: Mensaje
+  required_name: Escribe tu nombre.
+  required_message: Escribe un mensaje.
+  send: Enviar
+  sent: Tu mensaje se ha enviado. ¡Gracias!
+  error: Parece que mi servidor de correo no responde. Por favor, inténtalo de nuevo más tarde.
+  mail: Correo
+  github: Código y proyectos
+  linkedin: Perfil profesional
+
+footer:
+  copyright: Copyright (c) 2016-2026 Josep Sanz Campderrós

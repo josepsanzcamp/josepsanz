@@ -1,6 +1,5 @@
 
 all:
-	rm -f *.pdf *.html
+	rm -f *.pdf
 	php makepdf.php
 	bash makepdf.sh
-	php makehtml.php

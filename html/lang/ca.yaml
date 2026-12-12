@@ -1,0 +1,83 @@
+cv: pdf/cv_josep_sanz_catalan.t2t
+
+meta:
+  title: Josep Sanz Campderrós - Desenvolupador de programari lliure
+  description: Pàgina personal de Josep Sanz Campderrós, desenvolupador de programari lliure i creador de SaltOS.
+
+nav:
+  menu: Menú
+  projects: Projectes
+  about: Sobre mi
+  experience: Experiència
+  skills: Habilitats
+  contact: Contacte
+  language: Idioma
+  cv: Descarregar CV
+  mode:
+    auto: Mode automàtic
+    light: Mode clar
+    dark: Mode fosc
+
+hero:
+  role: Full Stack Software Engineer · Airbus DS GEO
+  title: Hola, soc <em>Josep Sanz</em>.
+  lead: Desenvolupo programari lliure des de fa més de 25 anys, del control de telescopis robòtics a la gestió empresarial amb SaltOS.
+  contact: Contactar
+  linux: 25+ anys amb GNU/Linux
+  saltos: Creador de SaltOS
+  free: Programari lliure
+  sectors:
+    space: Aeroespacial
+    astro: Astronomia robòtica
+    logistics: Logística
+    business: Gestió empresarial
+    embedded: Sistemes encastats
+
+projects:
+  eyebrow: Projectes
+  title: El que he construït.
+  lead: Programari lliure que continua viu, de la gestió empresarial als observatoris robòtics.
+  saltos: Suite de gestió lliure i modular amb CRM, vendes, compres, RRHH i correu. Funciona sense connexió, desa l'historial de cada canvi i creix amb apps declaratives. És l'evolució de SaltOS, amb anys d'ús en empreses reals.
+  openrocs: Capa de control per a observatoris robòtics. Planifica l'operació rutinària per treure el màxim rendiment científic, i vigila i reacciona davant de situacions que posin en risc la instal·lació.
+  gralla: Catàleg de 250 partitures per a gralla, convertides amb programari lliure a LilyPond, PDF, MIDI i MP3. L'aplicació en línia és 100% JavaScript.
+  rhinos: Eina per crear portals web professionals, fàcils d'administrar sense coneixements tècnics. Va néixer del mateix projecte que SaltOS i es manté al dia amb les últimes versions de PHP.
+  shot: Dashboard de SaltOS 4
+  more: 'A GitHub hi ha la resta del meu codi obert: cdesktopenv, covid19, lluisgesa, root-ro, scanner, sqlite-for-piwik i més, amb tot el seu historial.'
+  github: Veure a GitHub
+  v3: v3
+
+about:
+  eyebrow: Sobre mi
+  title: Qui soc.
+  lead: Enginyer de programari amb una carrera feta de R+D+i, programari lliure i projectes que duren.
+
+experience:
+  eyebrow: Experiència
+  title: La meva trajectòria.
+  lead: Del laboratori de física a la indústria aeroespacial. Prem cada etapa per veure'n el detall.
+  pdf: El CV complet, amb el detall de cada projecte, és en PDF.
+
+skills:
+  eyebrow: Habilitats
+  title: Amb què treballo.
+  lead: Tecnologies, eines i àmbits en què he treballat al llarg dels anys.
+
+contact:
+  eyebrow: Contacte
+  title: Parlem.
+  lead: Escriu-me per a un projecte, una col·laboració o simplement per saludar.
+  name: Nom
+  email: Correu electrònic
+  phone: Telèfon
+  message: Missatge
+  required_name: Escriu el teu nom.
+  required_message: Escriu un missatge.
+  send: Enviar
+  sent: El teu missatge s'ha enviat. Gràcies!
+  error: Sembla que el meu servidor de correu no respon. Si us plau, torna-ho a provar més tard.
+  mail: Correu
+  github: Codi i projectes
+  linkedin: Perfil professional
+
+footer:
+  copyright: Copyright (c) 2016-2026 Josep Sanz Campderrós
