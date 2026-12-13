@@ -31,6 +31,9 @@ function cv_inline(string $text): string
 function cv_load(string $file): array
 {
     $lines = file($file, FILE_IGNORE_NEW_LINES);
+    if (!$lines) {
+        throw new RuntimeException("Missing or empty CV: $file");
+    }
     $lines[0] = preg_replace('/^\xEF\xBB\xBF/', '', $lines[0]);
     $sections = [];
     $section = null;
