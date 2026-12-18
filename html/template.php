@@ -356,24 +356,25 @@ $logos = [
       <p><?= t('contact.lead') ?></p>
     </div>
     <div class="contact">
-      <form class="form panel" id="contact-form" novalidate data-sent="<?= t('contact.sent') ?>" data-error="<?= t('contact.error') ?>">
+      <form class="form panel" id="contact-form" action="https://contactme.saltos.org/php/contact_me.php" method="post" novalidate data-sent="<?= t('contact.sent') ?>" data-error="<?= t('contact.error') ?>">
+        <input type="text" name="website" hidden autocomplete="off" tabindex="-1" aria-hidden="true">
         <div class="row2">
           <div class="field">
             <label for="name"><?= t('contact.name') ?></label>
-            <input id="name" name="name" type="text" autocomplete="name" required title="<?= t('contact.required_name') ?>">
+            <input id="name" name="name" maxlength="100" type="text" autocomplete="name" required title="<?= t('contact.required_name') ?>">
           </div>
           <div class="field">
             <label for="email"><?= t('contact.email') ?></label>
-            <input id="email" name="email" type="email" autocomplete="email">
+            <input id="email" name="email" maxlength="254" type="email" autocomplete="email">
           </div>
         </div>
         <div class="field">
           <label for="phone"><?= t('contact.phone') ?></label>
-          <input id="phone" name="phone" type="tel" autocomplete="tel">
+          <input id="phone" name="phone" maxlength="40" type="tel" autocomplete="tel">
         </div>
         <div class="field">
           <label for="message"><?= t('contact.message') ?></label>
-          <textarea id="message" name="message" rows="6" required title="<?= t('contact.required_message') ?>"></textarea>
+          <textarea id="message" name="message" maxlength="4000" rows="6" required title="<?= t('contact.required_message') ?>"></textarea>
         </div>
         <div id="notice" aria-live="polite"></div>
         <div><button type="submit" class="btn btn-filled" id="send"><?= icon('send') ?><?= t('contact.send') ?></button></div>

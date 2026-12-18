@@ -150,36 +150,36 @@
         div.textContent = text;
         notice.appendChild(div);
     };
-    form.addEventListener('submit', event => {
+    form.addEventListener('submit', async event => {
         event.preventDefault();
-        if (!form.reportValidity()) {
-            return;
+        if (send.disabled) return;
+        for (const field of [form.elements.name, form.elements.message]) {
+            if (!field.value.trim()) field.value = '';
         }
-        const data = new URLSearchParams({
-            name: form.name.value,
-            email: form.email.value,
-            phone: form.phone.value,
-            message: form.message.value,
-        });
+        if (!form.reportValidity()) return;
+        const data = new URLSearchParams(new FormData(form));
+        const fields = form.querySelectorAll('input, textarea');
+        fields.forEach(field => field.readOnly = true);
         send.disabled = true;
-        fetch('https://contactme.saltos.org/php/contact_me.php', {
-            method: 'POST',
-            body: data,
-        }).then(response => {
-            if (!response.ok) {
-                throw new Error('bad response');
-            }
+        notice.textContent = '';
+        try {
+            const response = await fetch(form.action, {
+                method: 'POST',
+                body: data,
+                credentials: 'omit',
+                signal: AbortSignal.timeout(20000),
+            });
+            if (!response.ok || (await response.text()).trim() !== 'Message sent!') throw new Error();
             show('ok', form.dataset.sent);
             form.reset();
-        }).catch(() => {
+        } catch {
             show('ko', form.dataset.error);
-        }).finally(() => {
-            setTimeout(() => {
-                send.disabled = false;
-            }, 1000);
-        });
+        } finally {
+            send.disabled = false;
+            fields.forEach(field => field.readOnly = false);
+        }
     });
-    form.name.addEventListener('focus', () => {
+    form.elements.name.addEventListener('focus', () => {
         notice.innerHTML = '';
     });
 })();
