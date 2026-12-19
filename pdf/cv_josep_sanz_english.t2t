@@ -3,7 +3,7 @@ Josep Sanz Campderrós
 December 2026
 
 
-+Personal Data+
++Professional profile+
 
 [beginleft]
 
@@ -11,9 +11,9 @@ December 2026
 - Born in Barcelona on December 7, 1976.
 - Email: josep.sanz@saltos.org
 - Web: [www.josepsanz.net https://www.josepsanz.net] & [www.saltos.org https://www.saltos.org]
-- Github: [github.com/josepsanzcamp https://github.com/josepsanzcamp]
+- GitHub: [github.com/josepsanzcamp https://github.com/josepsanzcamp]
 %- Sourceforge: [sourceforge.net/u/josepsanzcamp https://sourceforge.net/u/josepsanzcamp]
-- Linkedin: [linkedin.com/in/josepsanzcamp https://linkedin.com/in/josepsanzcamp]
+- LinkedIn: [linkedin.com/in/josepsanzcamp https://linkedin.com/in/josepsanzcamp]
 %- Mastodont: [mastodont.cat/@josepsanzcamp https://mastodont.cat/@josepsanzcamp]
 %- Facebook: [facebook.com/josepsanzcamp https://facebook.com/josepsanzcamp]
 %- Twitter/X: [x.com/josepsanzcamp https://x.com/josepsanzcamp]
@@ -26,11 +26,13 @@ December 2026
 [images/foto_josep_sanz_small.png]
 [endright]
 
-+Academic training+
+I hold a degree in Computer Systems Engineering and have spent over 25 years developing software on Unix and GNU/Linux. I created [SaltOS https://www.saltos.org/], a free and open source ERP/CRM system, and developed control systems for robotic telescopes. At Airbus, I am responsible for the ground segment software and infrastructure of an aerospace project.
 
-- Computer Engineer (UPC).
-- Degree of Computer Applications Development.
-- Technician in Telecommunications Electronics.
++Education+
+
+- Degree in Computer Systems Engineering (UPC).
+- Advanced vocational qualification in Computer Application Development.
+- Vocational qualification in Telecommunications Electronics (FP-II).
 
 
 +Professional experience+
@@ -43,145 +45,128 @@ Full Stack Software Engineer:
 
 ++European Home Deliveries (2024-2025)++
 
-Developments for GNU/Linux environments and integration of SaltOS 4 in all business areas:
-- Integration of SaltOS 4 in all business areas of the company.
+SaltOS 4 deployment on GNU/Linux:
+- I integrated SaltOS 4 across all areas of the business.
 
 
 ++Freelance (2022-2025)++
 
-Developments for GNU/Linux and enhancements in the SaltOS and RhinOS projects:
-- RhinOS and SaltOS evolutions to run on the latest releases of PHP + third-party library updates.
-- Development of the new SaltOS 4 framework: backend in PHP, frontend in JavaScript, API based on REST and JSON requests.
-- Migration of SaltOS Server from CentOS 7 to the latest releases of Debian.
+SaltOS 4 architecture and development:
+- I designed and developed the SaltOS 4 framework with a PHP backend, a JavaScript frontend and a REST API that exchanges data in JSON.
+- I updated SaltOS and RhinOS to support newer PHP versions and upgraded their third-party libraries.
+- I migrated SaltOS Server from CentOS 7 to Debian.
 
 
 ++AB Custom Transports & Logistics, S.L. (2019-2022)++
 
-Developments for GNU/Linux environments and integration of SaltOS in all business areas:
-- Last mile mobile application for drivers, to operate even without internet.
-- Route optimization using AI and online appointment automation.
-- Integration of SaltOS in all the business areas of the company.
-- SaltOS connection with the company's old ERP (SQLServer).
-- Documentation recognition systems using OCR, bar codes and QR codes.
-- Automation of processes using embedded systems based on Raspberry Pi.
+Logistics automation and last-mile delivery:
+- I developed a web application that lets drivers manage deliveries offline.
+- I worked on route optimisation and online appointment scheduling.
+- I integrated SaltOS across the business and connected it to the existing ERP by replicating SQL Server data in MariaDB.
+- I automated document recognition using OCR, barcodes and QR codes.
+- I developed a label printing system using Raspberry Pi.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2011-2019)++
 
-Developments for GNU/Linux environments to control robotic telescopes:
-- Development of OpenROCS 2.0 (GPL-3.0 license), control software used by the TJO and SQT telescopes.
-- Development of the www.oadm.cat for the outreach of the TJO telescope, the www.ice.csic.es for the ICE and the www.ieec.cat for the IEEC.
-- Development of the MUR application: an online software for sending astronomical proposals.
-- Fork of the IndiCCD project to allow the control of multiple Andor cameras.
-- User interface and control system for the SQT telescope, the Allsky camera and the IEEC-CSIC telescope.
+Robotic telescope control on GNU/Linux:
+- I developed OpenROCS 2.0, open source control software for the TJO and SQT telescopes.
+- I adapted IndiCCD to control multiple Andor cameras and built interfaces for the SQT and IEEC-CSIC telescopes and the Allsky camera.
+- I built MUR for submitting astronomical observing proposals and developed the TJO, ICE and IEEC websites.
 
 
-++Wide Spectrum Software Solutions (2007-2011 in R+D Dept.)++
+++Wide Spectrum Software Solutions (2007-2011 in the R&D department)++
 
-Developments for GNU/Linux, MONO, Firmware, PDAs and web environments:
-- Development of the SaltOS and RhinOS projects released under the GPL-3.0 license.
-- Project for the NTE/ESA to do some parts of the unit-test of the LISA Pathfinder project.
-- Project for the IEEC to make improvements in the GOLD-RTR project (v2 and v3).
-- Multiple web projects (portals and online shops) to different customers.
-
-
-++Enfasystem (2006-2007 in R+D Dept.)++
-
-Developments for WEB using LAMP environments (Linux+Apache+MySQL+PHP):
-- Improvement of the 'admin' control panel
-- Development of the 'mecano' project
-- Development of the DBMailer project
-- Several collaborations with IEEC for the PARIS and GOLD-RTR projects
+R&D in open source software, scientific instrumentation and web applications:
+- I led the development of SaltOS and RhinOS and their release under the GPL-3.0 licence.
+- I performed unit testing on a LISA Pathfinder component for NTE/ESA.
+- I improved versions 2 and 3 of GOLD-RTR for the IEEC.
+- I developed web portals and online shops.
 
 
-++Ingeniería de la Información, IN2 (2005-2006 as team's chief)++
+++Enfasystem (2006-2007 in the R&D department)++
 
-Software development for GNU/Linux and Windows CE.
-- Use of security tools like Snort.
-- Programming of mobile devices using EVC++ 3.0 for PDA devices
-- Programming in C, PHP, .NET
-- Use of DBMS such as MySQL, ORACLE
+Web applications using Linux, Apache, MySQL and PHP:
+- I improved the administration panel and developed Mecano and DBMailer.
+- I collaborated with the IEEC on PARIS and GOLD-RTR.
+
+
+++Ingeniería de la Información, IN2 (2005-2006 as team leader)++
+
+Team leadership and development on GNU/Linux and Windows CE:
+- I developed PDA applications using eMbedded Visual C++ 3.0.
+- I worked with C++, PHP, .NET, MySQL, Oracle and security tools such as Snort.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2001-2005)++
 
-Development of software for UNIX environments.
-- Design and implementation of hardware and drivers.
-- Planning and implementation of software for various projects.
-- Programming in C with GTK, Tcl/Tk on Unix tcsh.
+Scientific instrumentation and software development on Unix:
+- I designed hardware and developed device drivers.
+- I planned and developed applications using C with GTK, Tcl/Tk and tcsh.
 
 
 ++Univ. Politècnica de Catalunya, Dept. of Applied Physics (1999-2001)++
 
-Administration of Unix Systems and Microsoft Windows
-- Implementation of network security systems (SSL)
-- Security audits for the computer systems of the department
-- Software development and maintenance of the department's intranet
-- Software development for the Generalitat de Catalunya (SIGMA and NivAval)
-- Collaborations with the WAFAE association.
-- Support to users, and so on.
+Unix and Windows systems administration and software development:
+- I conducted security audits, implemented network protection measures and provided user support.
+- I developed and maintained the department’s intranet.
+- I developed acoustic modelling and assessment applications for the Catalan Government’s Department of the Environment.
+- I worked with the WAFAE association.
 
 
-+About me+
++Free software and research+
 
-- Throughout my professional career I have carried out R+D+i tasks (Research, Development and Innovation).
-- I have been working in Unix and GNU/Linux environments for 25 years, I have participated in process automation and big data processing projects (OpenROCS, motor control and astronomical telescopes), backend and frontend development (SaltOS, RhinOS and custom apps for web and desktop) and programming for embedded systems (Altera, Xilinx, Arduino, Raspberry Pi and Trio Motion).
-- In the Wide Spectrum Software Solutions business project, I directed the [SaltOS https://github.com/josepsanzcamp/SaltOS/] and [RhinOS https://github.com/josepsanzcamp/RhinOS/] projects, as well as their release under the GPL-3.0 license, currently I continue developing on these projects.
-- I have been a member of the board of directors of CatPL, the association of Catalan Free Software Companies, and I have given talks on free software.
-- I have worked in research environments such as the Institut d’Estudis Espacials de Catalunya and the Univ. Politècnica de Catalunya, Dept. of Applied Physics.
-- In the last years I have carried out tasks of optimization and automation of processes in the logistics sector, using algorithms such as STRIPS and languages such as PDDL.
-- I have published a repository at [github https://github.com/josepsanzcamp/gralla/] with a web of scores and audios for gralla at [gralla.josepsanz.net https://gralla.josepsanz.net]
-- I have also contributed to free software projects such as phpMyAdmin, Mroonga, MuseScore, PHP, jQuery-UI, jquery-timepicker, TCPDF, WarnockPDF, root-ro, handsontable, masonry, hhvm, jGrowl, sqlite-for-piwik, webapp-xul-wrapper, php-osx, jsmin-php, jquery-grab-bag, pdf.js, Columnizer-jQuery-Plugin
+- I created [SaltOS https://github.com/josepsanzcamp/SaltOS/] and [RhinOS https://github.com/josepsanzcamp/RhinOS/]. I use SaltOS to build business management applications. RhinOS is a framework for building web portals.
+- At the IEEC and UPC, I worked on scientific instrumentation, automation and data processing. In logistics, I have applied planning techniques using STRIPS and PDDL.
+- I have programmed embedded systems using Altera, Xilinx, Arduino, Raspberry Pi and Trio Motion.
+- I have contributed to projects including PHP, phpMyAdmin, Mroonga, MuseScore, TCPDF and PDF.js.
+- I have served on the board of CatPL and given talks on free software.
+- I have also published the [source code https://github.com/josepsanzcamp/gralla/] for [gralla.josepsanz.net https://gralla.josepsanz.net], a collection of sheet music and recordings for the gralla, a Catalan wind instrument.
 
 
 +Languages+
 
-- Spanish native (read, written and spoken).
-- Catalan native (read, written and spoken).
-- Technical English (intermediate level for read, write and speak).
+- Spanish, native (reading, writing and speaking).
+- Catalan, native (level C, reading, writing and speaking).
+- Technical English, intermediate (reading, writing and speaking).
 
 
 +Keywords+
 
-- Operating systems: GNU/Linux, Unix Solaris, HP-UX, Slackware, Centos, Debian, Ubuntu, RedHat, Fedora, LAMP, Microsoft, Raspbian
-- Databases: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite, Mroonga
+- Operating systems: GNU/Linux, Unix Solaris, HP-UX, Slackware, CentOS, Debian, Ubuntu, Red Hat, Fedora, LAMP, Microsoft, Raspbian
+- Databases: MySQL, PostgreSQL, Oracle, SQL Server, MariaDB, SQLite, Mroonga
 - Services: Samba, Apache, FTP, HTTP, SSH, Crontab, Docker
-- Programming: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, Latex, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
-- Programs: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
-- Embedded: PLC, FPGA, Altera, TETRA, PDA, NIOS, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPI, RTOS, Trio Motion
+- Programming: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, LaTeX, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
+- Programs: WordPress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, jQuery UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
+- Embedded systems: PLC, FPGA, Altera, TETRA, PDA, NIOS, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPI, RTOS, Trio Motion
 - Projects: SaltOS, RhinOS, OpenROCS
 - Licenses: GPL, MIT, BSD, Open Source, Free Software
 - Logistics: CitasWEB, Maps, Routes, Transfers, Tracking, Last mile, Deliveries, Reverse logistics, Pickups, B2B, B2C, C2C, Orders, Parcels, AI, Call Center, ERP, CMS, OCR, QR, Codebar
 - Protocols: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
-- Integration: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON, YAML
-- Technologies: Bluetooth, GPS, Ethernet, GPRS, WIFI, RS232
-- Quality: Unit test, Validation test, Cantata, Jest, Puppeteer, Bazaar, Subversion, Git, PHPStan, phpcs, phpunit, phploc, phpmd, phpdoc
+- Integration: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, RSS, ATOM, JSON, YAML
+- Technologies: Bluetooth, GPS, Ethernet, GPRS, Wi-Fi, RS232
+- Quality: Unit test, Validation test, Cantata, Jest, Puppeteer, Bazaar, Subversion, Git, PHPStan, phpcs, PHPUnit, phploc, phpmd, phpdoc
 - Astronomy: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
 - Others: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Audit, DoS
 
 
 [newpage]
 
-+Annex (detailed professional experience)+
++Professional experience in detail+
 
 ++AIRBUS DS GEO SG, S.A. (Since 2025)++
 
-Full Stack Software Engineer:
-- Responsible for designing, developing and deploying the ground segment software and infrastructure for an aerospace project.
+[experience]
 
 
 ++European Home Deliveries (2024-2025)++
 
-Developments for GNU/Linux environments and integration of SaltOS 4 in all business areas:
-- Integration of SaltOS 4 in all business areas of the company.
+[experience]
 
 
 ++Freelance (2022-2025)++
 
-Developments for GNU/Linux and enhancements in the SaltOS and RhinOS projects:
-- RhinOS and SaltOS evolutions to run on the latest releases of PHP + third-party library updates.
-- Development of the new SaltOS 4 framework: backend in PHP, frontend in JavaScript, API based on REST and JSON requests.
-- Migration of SaltOS Server from CentOS 7 to the latest releases of Debian.
+[experience]
 
 
 [images/saltos4-login-dashboard.png]
@@ -194,14 +179,10 @@ Developments for GNU/Linux and enhancements in the SaltOS and RhinOS projects:
 
 ++AB Custom Transports & Logistics, S.L. (2019-2022)++
 
-Developments for GNU/Linux environments and integration of SaltOS in all business areas:
-- Last mile mobile application for drivers, to operate even without internet.
-- Route optimization using AI and online appointment automation.
-- Integration of SaltOS in all the business areas of the company.
-- SaltOS connection with the company's old ERP (SQLServer).
-- Documentation recognition systems using OCR, bar codes and QR codes.
-- Automation of processes using embedded systems based on Raspberry Pi.
+[experience]
 
+
+Route optimisation used artificial intelligence techniques.
 
 +++Last mile mobile application project+++
 
@@ -278,12 +259,7 @@ System that allows the integration of clients with the generic import of the old
 
 ++Institut d’Estudis Espacials de Catalunya (2011-2019)++
 
-Developments for GNU/Linux environments to control robotic telescopes:
-- Development of OpenROCS 2.0 (GPL-3.0 license), the control software used by the TJO and SQT telescopes.
-- Development of the www.oadm.cat for the outreach of the TJO telescope, the www.ice.csic.es for the ICE and the www.ieec.cat for the IEEC.
-- Development of the MUR application: an online software for sending astronomical proposals.
-- Fork of the IndiCCD project to allow the control of multiple Andor cameras.
-- User interface and control system for the SQT telescope, the Allsky camera and the IEEC-CSIC telescope.
+[experience]
 
 
 +++IEEC website project+++
@@ -403,14 +379,12 @@ Software for unattended control of TJO (OAdM) and SQT astronomical telescopes.
 
 [images/proyecto_openrocs2.jpg]
 
-++Wide Spectrum Software Solutions (2007-2011 in R+D Dept.)++
+++Wide Spectrum Software Solutions (2007-2011 in the R&D department)++
 
-Developments for GNU/Linux, MONO, Firmware, PDAs and web environments:
-- Development of the SaltOS and RhinOS projects released under the GPL-3.0 license.
-- Project for the NTE/ESA to do some parts of the unit-test of the LISA Pathfinder project.
-- Project for the IEEC to make improvements in the GOLD-RTR project (v2 and v3).
-- Multiple web projects (portals and online shops) to different customers.
+[experience]
 
+
+I also worked with GNU/Linux, Mono, firmware and PDA applications.
 
 +++NTE/ESA - LTPS project+++
 
@@ -613,13 +587,9 @@ Several online applications:
 
 [images/tienda_online_tu_tienda_de_videojuegos_com.jpg]
 
-++Enfasystem (2006-2007 in R+D Dept.)++
+++Enfasystem (2006-2007 in the R&D department)++
 
-Developments for WEB using LAMP environments (Linux+Apache+MySQL+PHP):
-- Improvement of the 'admin' control panel
-- Development of the 'mecano' project
-- Development of the DBMailer project
-- Several collaborations with IEEC for the PARIS and GOLD-RTR projects
+[experience]
 
 
 +++ADMIN project (www.saltos.org/rhinos)+++
@@ -686,13 +656,9 @@ Configuration of the computer systems for data reception
 - Empirical calibration and performance certification document
 
 
-++Ingeniería de la Información, IN2 (2005-2006 as team's chief)++
+++Ingeniería de la Información, IN2 (2005-2006 as team leader)++
 
-Software development for GNU/Linux and Windows CE.
-- Use of security tools like Snort.
-- Programming of mobile devices using EVC++ 3.0 for PDA devices
-- Programming in C, PHP, .NET
-- Use of DBMS such as MySQL, ORACLE
+[experience]
 
 
 +++SNIFFER project+++
@@ -746,10 +712,7 @@ Development of applications software to migrate from Portal to PHP
 
 ++Institut d’Estudis Espacials de Catalunya (2001-2005)++
 
-Development of software for UNIX environments.
-- Design and implementation of hardware and drivers.
-- Planning and implementation of software for various projects.
-- Programming in C with GTK, Tcl/Tk on Unix tcsh.
+[experience]
 
 
 +++REALTIME (COST716) project+++
@@ -810,14 +773,10 @@ for ALTERA programming environments:
 
 ++Univ. Politècnica de Catalunya, Dept. of Applied Physics (1999-2001)++
 
-Administration of Unix Systems and Microsoft Windows
-- Implementation of network security systems (SSL)
-- Security Audits of computer systems department
-- Software development and maintenance of the department's intranet
-- Software development for the Generalitat de Catalunya (SIGMA and NivAval)
-- Collaborations with the WAFAE association.
-- Support to users, and so on.
+[experience]
 
+
+I used SSL to protect network communications.
 
 +++SIGMA, Sistema Informàtic de Gestió i Modelització Acústica+++
 
