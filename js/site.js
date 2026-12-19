@@ -139,6 +139,55 @@
         summary.addEventListener('click', event => event.preventDefault());
     });
 
+    const jobs = [...document.querySelectorAll('#jobs .job.has-detail')];
+    const toggleJobs = document.getElementById('toggle-jobs');
+    const allOpen = () => jobs.every(job => job.open);
+    const syncJobs = () => toggleJobs.setAttribute('aria-expanded', String(allOpen()));
+    jobs.forEach(job => job.addEventListener('toggle', syncJobs));
+    toggleJobs.addEventListener('click', () => {
+        const open = !allOpen();
+        jobs.forEach(job => job.open = open);
+        syncJobs();
+    });
+    syncJobs();
+    toggleJobs.hidden = jobs.length === 0;
+
+    // Highlight skills without rearranging the columns
+    const search = document.querySelector('.skill-search');
+    const query = search.querySelector('input');
+    const clear = search.querySelector('button');
+    const result = search.querySelector('output');
+    const normalize = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+    const skills = [...document.querySelectorAll('.skills .tags span')].map(tag => ({
+        tag, name: normalize(tag.textContent)
+    }));
+    const panels = document.querySelectorAll('.skills .panel');
+    const highlight = () => {
+        const term = normalize(query.value.trim());
+        let count = 0;
+        for (const {tag, name} of skills) {
+            const match = term !== '' && name.includes(term);
+            tag.classList.toggle('match', match);
+            tag.classList.toggle('dim', term !== '' && !match);
+            if (match) count++;
+        }
+        panels.forEach(panel => panel.classList.toggle('dim', term !== '' && !panel.querySelector('.match')));
+        clear.hidden = !query.value;
+        result.value = !term ? '' : count ? result.dataset.matches + ': ' + count : result.dataset.empty;
+    };
+    const resetSearch = () => {
+        query.value = '';
+        highlight();
+        query.focus();
+    };
+    query.addEventListener('input', highlight);
+    query.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !event.isComposing) resetSearch();
+    });
+    clear.addEventListener('click', resetSearch);
+    search.hidden = false;
+    highlight();
+
     // Contact form, sent to the contactme service
     const form = document.getElementById('contact-form');
     const notice = document.getElementById('notice');

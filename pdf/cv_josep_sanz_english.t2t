@@ -1,6 +1,6 @@
 ﻿Professional Profile
 Josep Sanz Campderrós
-June 2025
+December 2026
 
 
 +Personal Data+
@@ -37,7 +37,9 @@ June 2025
 
 ++AIRBUS DS GEO SG, S.A. (Since 2025)++
 
-Full Stack Software Engineer
+Full Stack Software Engineer:
+- Responsible for designing, developing and deploying the ground segment software and infrastructure for an aerospace project.
+
 
 ++European Home Deliveries (2024-2025)++
 
@@ -142,18 +144,18 @@ Administration of Unix Systems and Microsoft Windows
 +Keywords+
 
 - Operating systems: GNU/Linux, Unix Solaris, HP-UX, Slackware, Centos, Debian, Ubuntu, RedHat, Fedora, LAMP, Microsoft, Raspbian
-- Databases: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite
-- Services: Samba, Apache, FTP, HTTP, SSH, Crontab
+- Databases: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite, Mroonga
+- Services: Samba, Apache, FTP, HTTP, SSH, Crontab, Docker
 - Programming: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, Latex, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
-- Programs: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor
+- Programs: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
 - Embedded: PLC, FPGA, Altera, TETRA, PDA, NIOS, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPI, RTOS, Trio Motion
 - Projects: SaltOS, RhinOS, OpenROCS
 - Licenses: GPL, MIT, BSD, Open Source, Free Software
 - Logistics: CitasWEB, Maps, Routes, Transfers, Tracking, Last mile, Deliveries, Reverse logistics, Pickups, B2B, B2C, C2C, Orders, Parcels, AI, Call Center, ERP, CMS, OCR, QR, Codebar
 - Protocols: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
-- Integration: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON
+- Integration: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON, YAML
 - Technologies: Bluetooth, GPS, Ethernet, GPRS, WIFI, RS232
-- Quality: Unit test, Validation test, Cantata, Bazaar, Subversion, Git, phpcs, phpunit, phploc, phpmd, phpdoc
+- Quality: Unit test, Validation test, Cantata, Jest, Puppeteer, Bazaar, Subversion, Git, PHPStan, phpcs, phpunit, phploc, phpmd, phpdoc
 - Astronomy: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
 - Others: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Audit, DoS
 
@@ -164,7 +166,9 @@ Administration of Unix Systems and Microsoft Windows
 
 ++AIRBUS DS GEO SG, S.A. (Since 2025)++
 
-Full Stack Software Engineer
+Full Stack Software Engineer:
+- Responsible for designing, developing and deploying the ground segment software and infrastructure for an aerospace project.
+
 
 ++European Home Deliveries (2024-2025)++
 

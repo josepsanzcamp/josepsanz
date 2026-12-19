@@ -78,7 +78,8 @@ $linkedin = 'https://linkedin.com/in/josepsanzcamp';
 $email = 'josep.sanz@saltos.org';
 $langs = ['ca' => 'Català', 'es' => 'Español', 'en' => 'English'];
 $pdfs = ['ca' => 'catalan', 'es' => 'spanish', 'en' => 'english'];
-$pdf = "pdf/cv_josep_sanz_{$pdfs[$lang]}_full.pdf";
+$pdf = "pdf/cv_josep_sanz_{$pdfs[$lang]}_preview.pdf";
+$fullPdf = "pdf/cv_josep_sanz_{$pdfs[$lang]}_full.pdf";
 $menu = [
     'projects' => '#projects',
     'about' => '#about',
@@ -186,7 +187,7 @@ $logos = [
       <h1><?= t('hero.title') ?></h1>
       <p class="lead"><?= t('hero.lead') ?></p>
       <div class="ctas">
-        <a class="btn btn-filled" href="<?= $pdf ?>"><?= icon('download') ?><?= t('nav.cv') ?></a>
+        <a class="btn btn-filled" href="<?= $pdf ?>"><?= icon('download') ?><?= t('hero.cv') ?></a>
         <a class="btn btn-tonal" href="#contact"><?= icon('mail') ?><?= t('hero.contact') ?></a>
         <a class="btn btn-text" href="<?= $github ?>" target="_blank" rel="noopener"><?= icon('open_in_new') ?>GitHub</a>
       </div>
@@ -258,35 +259,34 @@ $logos = [
 </section>
 
 <section class="sec alt" id="about">
-  <div class="wrap">
-    <div class="head">
-      <span class="eyebrow"><?= t('about.eyebrow') ?></span>
-      <h2><?= t('about.title') ?></h2>
-      <p><?= t('about.lead') ?></p>
-    </div>
-    <div class="about">
+  <div class="wrap about">
+    <div>
+      <div class="head">
+        <span class="eyebrow"><?= t('about.eyebrow') ?></span>
+        <h2><?= t('about.title') ?></h2>
+      </div>
       <ul class="facts prose">
-<?php foreach ($cv[3]['bullets'] as $bullet) : ?>
+<?php foreach (t('about.facts') as $bullet) : ?>
         <li><?= icon('check_circle', 'fill') ?><span><?= $bullet ?></span></li>
 <?php endforeach; ?>
       </ul>
-      <div class="side">
-        <div class="panel">
-          <h3><?= icon('school') ?><?= htmlspecialchars($cv[1]['title']) ?></h3>
-          <ul>
+    </div>
+    <div class="side">
+      <div class="panel">
+        <h3><?= icon('school') ?><?= htmlspecialchars($cv[1]['title']) ?></h3>
+        <ul>
 <?php foreach ($cv[1]['bullets'] as $bullet) : ?>
-            <li><?= $bullet ?></li>
+          <li><?= $bullet ?></li>
 <?php endforeach; ?>
-          </ul>
-        </div>
-        <div class="panel">
-          <h3><?= icon('translate') ?><?= htmlspecialchars($cv[4]['title']) ?></h3>
-          <ul>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3><?= icon('translate') ?><?= htmlspecialchars($cv[4]['title']) ?></h3>
+        <ul>
 <?php foreach ($cv[4]['bullets'] as $bullet) : ?>
-            <li><?= $bullet ?></li>
+          <li><?= $bullet ?></li>
 <?php endforeach; ?>
-          </ul>
-        </div>
+        </ul>
       </div>
     </div>
   </div>
@@ -294,12 +294,22 @@ $logos = [
 
 <section class="sec" id="experience">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow"><?= t('experience.eyebrow') ?></span>
-      <h2><?= t('experience.title') ?></h2>
-      <p><?= t('experience.lead') ?></p>
+    <div class="head head-actions">
+      <div>
+        <span class="eyebrow"><?= t('experience.eyebrow') ?></span>
+        <h2><?= t('experience.title') ?></h2>
+        <p><?= t('experience.lead') ?></p>
+      </div>
+      <button type="button" class="btn btn-tonal btn-small" id="toggle-jobs" aria-controls="jobs" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M7 9l5-5 5 5M7 15l5 5 5-5"/>
+          <path d="M7 4l5 5 5-5M7 20l5-5 5 5"/>
+        </svg>
+        <span><?= t('experience.expand') ?></span>
+        <span><?= t('experience.collapse') ?></span>
+      </button>
     </div>
-    <ol class="timeline prose">
+    <ol class="timeline prose" id="jobs">
 <?php foreach ($cv[2]['subs'] as $index => $sub) : ?>
 <?php $job = cv_job($sub['title']); $detail = count($sub['bullets']) > 0; ?>
       <li<?= $index === 0 ? ' class="now"' : '' ?>>
@@ -324,17 +334,29 @@ $logos = [
     </ol>
     <div class="more">
       <p><?= t('experience.pdf') ?></p>
-      <a class="btn btn-tonal btn-small" href="<?= $pdf ?>"><?= icon('download') ?><?= t('nav.cv') ?></a>
+      <a class="btn btn-tonal btn-small" href="<?= $fullPdf ?>"><?= icon('download') ?><?= t('experience.cv') ?></a>
     </div>
   </div>
 </section>
 
 <section class="sec alt" id="skills">
   <div class="wrap">
-    <div class="head">
-      <span class="eyebrow"><?= t('skills.eyebrow') ?></span>
-      <h2><?= t('skills.title') ?></h2>
-      <p><?= t('skills.lead') ?></p>
+    <div class="head head-actions">
+      <div>
+        <span class="eyebrow"><?= t('skills.eyebrow') ?></span>
+        <h2><?= t('skills.title') ?></h2>
+        <p><?= t('skills.lead') ?></p>
+      </div>
+      <div class="skill-search" role="search" hidden>
+        <div class="field">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/>
+          </svg>
+          <input type="search" id="skill-query" aria-label="<?= t('skills.search') ?>" placeholder="<?= t('skills.search') ?>" autocomplete="off">
+          <button type="button" class="icon-btn" aria-label="<?= t('skills.clear') ?>" hidden><?= icon('close') ?></button>
+        </div>
+        <output for="skill-query" data-matches="<?= t('skills.matches') ?>" data-empty="<?= t('skills.empty') ?>"></output>
+      </div>
     </div>
     <div class="skills">
 <?php foreach ($cv[5]['bullets'] as $bullet) : ?>

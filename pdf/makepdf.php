@@ -59,7 +59,8 @@ foreach ($files as $file) {
     $buffer2 = str_replace("\\item", "\\item[\\color{myblue}\$\\bullet\$]", $buffer2);
     $buffer2 = str_replace("[newpage]", "\\newpage", $buffer2);
     $buffer2 = str_replace("[newpage2]", "\\mynewpage", $buffer2);
-    $buffer2 = str_replace("\\maketitle", "\\maketitle\n\\thispagestyle{empty}\n\\setcounter{page}{0}", $buffer2);
+    $buffer2 = str_replace("\\maketitle", "\\maketitle\n\\thispagestyle{empty}\n\\pagenumbering{roman}", $buffer2);
+    $buffer2 = str_replace("\\tableofcontents", "\\tableofcontents\n\\clearpage\n\\pagenumbering{arabic}", $buffer2);
     foreach ($buffer2 as $key => $val) {
         if (strpos($val, "\\author{") !== false) {
             $buffer2[$key] = str_replace("|", "\\\\\n", $val);

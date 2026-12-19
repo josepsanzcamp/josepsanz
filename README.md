@@ -26,4 +26,4 @@ Personal website and CV of Josep Sanz Campderrós.
 - `make -C html`: builds `index.html` (language redirect), `index.{ca,es,en}.html` and `gralla/index.html`.
 - `make -C pdf`: builds the PDFs of the CV.
 
-Tools: PHP with the yaml extension, [minify](https://github.com/tdewolff/minify), [terser](https://github.com/terser/terser), txt2tags, pdflatex and ghostscript.
+Tools: PHP with the yaml extension, [minify](https://github.com/tdewolff/minify), [terser](https://github.com/terser/terser), txt2tags, pdflatex, ghostscript and qpdf.

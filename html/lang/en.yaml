@@ -19,9 +19,10 @@ nav:
     dark: Dark mode
 
 hero:
-  role: Full Stack Software Engineer · Airbus DS GEO
+  role: Senior Software Engineer · Software Architecture · R&amp;D · Open Source
   title: Hi, I'm <em>Josep Sanz</em>.
-  lead: I have been building free software for more than 25 years, from robotic telescope control to business management with SaltOS.
+  lead: I hold a degree in Computer Systems Engineering and have over 25 years of experience in software development, technology research and process automation on Unix and GNU/Linux.
+  cv: Download CV (4 pages)
   contact: Get in touch
   linux: 25+ years on GNU/Linux
   saltos: Creator of SaltOS
@@ -49,18 +50,30 @@ projects:
 about:
   eyebrow: About
   title: Who I am.
-  lead: Software engineer with a career made of R&amp;D, free software and projects that last.
+  facts:
+    - My work ranges from controlling robotic telescopes and programming embedded systems to designing web architectures and ERP/CRM systems.
+    - I’ve worked in aerospace, scientific research, logistics and enterprise software development.
+    - I created SaltOS and RhinOS, two free software projects that I’ve led and developed for much of my career.
+    - I enjoy solving complex problems by combining software development, electronics, automation and research.
+    - I currently work as a Full Stack Software Engineer at Airbus DS GEO SG.
 
 experience:
   eyebrow: Experience
   title: My journey.
-  lead: From the physics lab to the aerospace industry. Tap each stage to see the details.
+  lead: From the physics lab to the aerospace industry.
+  expand: Expand all
+  collapse: Collapse all
+  cv: Download full CV (32 pages)
   pdf: The full CV, with the details of every project, is available as a PDF.
 
 skills:
   eyebrow: Skills
   title: What I work with.
   lead: Technologies, tools and fields I have worked with over the years.
+  search: Search technologies…
+  clear: Clear search
+  matches: Matches
+  empty: No matches
 
 contact:
   eyebrow: Contact

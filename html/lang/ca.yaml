@@ -19,9 +19,10 @@ nav:
     dark: Mode fosc
 
 hero:
-  role: Full Stack Software Engineer · Airbus DS GEO
+  role: Senior Software Engineer · Software Architecture · R&amp;D · Open Source
   title: Hola, soc <em>Josep Sanz</em>.
-  lead: Desenvolupo programari lliure des de fa més de 25 anys, del control de telescopis robòtics a la gestió empresarial amb SaltOS.
+  lead: Enginyer tècnic en Informàtica de Sistemes amb més de 25 anys d’experiència en desenvolupament de programari, recerca tecnològica i automatització de processos en entorns Unix i GNU/Linux.
+  cv: Descarregar CV (4 pàgines)
   contact: Contactar
   linux: 25+ anys amb GNU/Linux
   saltos: Creador de SaltOS
@@ -49,18 +50,30 @@ projects:
 about:
   eyebrow: Sobre mi
   title: Qui soc.
-  lead: Enginyer de programari amb una carrera feta de R+D+i, programari lliure i projectes que duren.
+  facts:
+    - La meva trajectòria va des del control robòtic de telescopis i la programació de sistemes encastats fins al disseny d’arquitectures web i sistemes ERP/CRM.
+    - He treballat en el sector aeroespacial, la recerca científica, la logística i el desenvolupament de programari empresarial.
+    - Soc el creador de SaltOS i RhinOS, dos projectes de programari lliure que he dirigit i desenvolupat durant bona part de la meva carrera professional.
+    - M’apassiona resoldre problemes complexos mitjançant la tecnologia, combinant el desenvolupament de programari, l’electrònica, l’automatització i la recerca.
+    - Actualment treballo com a Full Stack Software Engineer a Airbus DS GEO SG.
 
 experience:
   eyebrow: Experiència
   title: La meva trajectòria.
-  lead: Del laboratori de física a la indústria aeroespacial. Prem cada etapa per veure'n el detall.
+  lead: Del laboratori de física a la indústria aeroespacial.
+  expand: Desplega-ho tot
+  collapse: Plega-ho tot
+  cv: Descarregar CV complet (32 pàgines)
   pdf: El CV complet, amb el detall de cada projecte, és en PDF.
 
 skills:
   eyebrow: Habilitats
   title: Amb què treballo.
   lead: Tecnologies, eines i àmbits en què he treballat al llarg dels anys.
+  search: Cerca una tecnologia…
+  clear: Esborra la cerca
+  matches: Coincidències
+  empty: Cap coincidència
 
 contact:
   eyebrow: Contacte

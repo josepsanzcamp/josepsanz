@@ -1,6 +1,6 @@
 ﻿Currículum Vitae
 Josep Sanz Campderrós
-Junio de 2025
+Diciembre de 2026
 
 
 +Datos personales+
@@ -37,7 +37,9 @@ Junio de 2025
 
 ++AIRBUS DS GEO SG, S.A. (Desde 2025)++
 
-Full Stack Software Engineer
+Full Stack Software Engineer:
+- Responsable del diseño, desarrollo y despliegue del software y la infraestructura del segmento de tierra de un proyecto aeroespacial.
+
 
 ++European Home Deliveries (2024-2025)++
 
@@ -142,18 +144,18 @@ Administración de sistemas Unix y Windows
 +Palabras clave+
 
 - Sistemas operativos: GNU/Linux, Unix Solaris, HP-UX, Slackware, Centos, Debian, Ubuntu, RedHat, Fedora, LAMP, Microsoft, Raspbian
-- Bases de datos: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite
-- Servicios: Samba, Apache, FTP, HTTP, SSH, Crontab
+- Bases de datos: MySQL, PostgreSQL, Oracle, SQLServer, MariaDB, SQLite, Mroonga
+- Servicios: Samba, Apache, FTP, HTTP, SSH, Crontab, Docker
 - Programación: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, Latex, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
-- Programas: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor
+- Programas: Wordpress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, Jquery-UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
 - Embedded: PLC, FPGA, Altera, TETRA, PDA, NIOS, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPI, RTOS, Trio Motion
 - Proyectos: SaltOS, RhinOS, OpenROCS
 - Licencias: GPL, MIT, BSD, Open Source, Free Software
 - Logística: CitasWEB, Maps, Rutas, Transfers, Tracking, Última milla, Entregas, Logística inversa, Recogidas, B2B, B2C, C2C, Orders, Parcels, IA, Call Center, ERP, CMS, OCR, QR, Codebar
 - Protocolos: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
-- Integración: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON
+- Integración: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, XML, RSS, ATOM, JSON, YAML
 - Tecnologías: Bluetooth, GPS, Ethernet, GPRS, WIFI, RS232
-- Calidad: Unit test, Validation test, Cantata, Bazaar, Subversion, Git, phpcs, phpunit, phploc, phpmd, phpdoc
+- Calidad: Unit test, Validation test, Cantata, Jest, Puppeteer, Bazaar, Subversion, Git, PHPStan, phpcs, phpunit, phploc, phpmd, phpdoc
 - Astronomía: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
 - Otros: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoría, DoS
 
@@ -164,7 +166,9 @@ Administración de sistemas Unix y Windows
 
 ++AIRBUS DS GEO SG, S.A. (Desde 2025)++
 
-Full Stack Software Engineer
+Full Stack Software Engineer:
+- Responsable del diseño, desarrollo y despliegue del software y la infraestructura del segmento de tierra de un proyecto aeroespacial.
+
 
 ++European Home Deliveries (2024-2025)++
 

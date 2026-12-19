@@ -19,9 +19,10 @@ nav:
     dark: Modo oscuro
 
 hero:
-  role: Full Stack Software Engineer · Airbus DS GEO
+  role: Senior Software Engineer · Software Architecture · R&amp;D · Open Source
   title: Hola, soy <em>Josep Sanz</em>.
-  lead: Desarrollo software libre desde hace más de 25 años, del control de telescopios robóticos a la gestión empresarial con SaltOS.
+  lead: Ingeniero técnico en Informática de Sistemas con más de 25 años de experiencia en desarrollo de software, investigación tecnológica y automatización de procesos en entornos Unix y GNU/Linux.
+  cv: Descargar CV (4 páginas)
   contact: Contactar
   linux: 25+ años en GNU/Linux
   saltos: Creador de SaltOS
@@ -49,18 +50,30 @@ projects:
 about:
   eyebrow: Sobre mí
   title: Quién soy.
-  lead: Ingeniero de software con una carrera hecha de I+D+i, software libre y proyectos que duran.
+  facts:
+    - Mi trayectoria abarca desde el control robótico de telescopios y la programación de sistemas empotrados hasta el diseño de arquitecturas web y sistemas ERP/CRM.
+    - He trabajado en el sector aeroespacial, la investigación científica, la logística y el desarrollo de software empresarial.
+    - Soy el creador de SaltOS y RhinOS, dos proyectos de software libre que he dirigido y desarrollado durante buena parte de mi carrera profesional.
+    - Me apasiona resolver problemas complejos mediante la tecnología, combinando el desarrollo de software, la electrónica, la automatización y la investigación.
+    - Actualmente trabajo como Full Stack Software Engineer en Airbus DS GEO SG.
 
 experience:
   eyebrow: Experiencia
   title: Mi trayectoria.
-  lead: Del laboratorio de física a la industria aeroespacial. Pulsa en cada etapa para ver el detalle.
+  lead: Del laboratorio de física a la industria aeroespacial.
+  expand: Expandir todo
+  collapse: Contraer todo
+  cv: Descargar CV completo (32 páginas)
   pdf: El CV completo, con el detalle de cada proyecto, está en PDF.
 
 skills:
   eyebrow: Habilidades
   title: Con qué trabajo.
   lead: Tecnologías, herramientas y ámbitos en los que he trabajado a lo largo de los años.
+  search: Buscar tecnología…
+  clear: Limpiar búsqueda
+  matches: Coincidencias
+  empty: Sin coincidencias
 
 contact:
   eyebrow: Contacto
