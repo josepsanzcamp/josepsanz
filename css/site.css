@@ -248,8 +248,9 @@ img { max-width: 100%; height: auto; display: block; }
 }
 .timeline > li.now .years { background: var(--md-sys-color-success-container); color: var(--md-sys-color-on-success-container); }
 .job { background: var(--md-sys-color-surface); border: 1px solid var(--md-sys-color-outline-variant); border-radius: var(--md-sys-shape-corner-large); }
-.job summary { list-style: none; padding: 16px 20px; display: grid; grid-template-columns: 1fr auto; gap: 2px 16px; align-items: center; }
+.job summary { list-style: none; padding: 16px 20px; display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; align-items: center; }
 .job.has-detail summary { cursor: pointer; }
+.job[open] summary { padding-bottom: 6px; }
 .job summary::-webkit-details-marker { display: none; }
 .job .company { font: 600 18px/24px var(--md-ref-typeface-brand); }
 .job .note { font: var(--md-sys-typescale-body-medium); color: var(--md-sys-color-on-surface-variant); }

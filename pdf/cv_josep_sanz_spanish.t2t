@@ -31,7 +31,7 @@ Soy ingeniero técnico en Informática de Sistemas y llevo más de 25 años desa
 +Formación académica+
 
 - Ingeniería Técnica en Informática de Sistemas (UPC).
-- Formación profesional de grado superior en Desarrollo de Aplicaciones Informáticas.
+- Ciclos formativos de grado superior en Desarrollo de Aplicaciones Informáticas.
 - Título de FP-II de técnico electrónico de telecomunicaciones.
 
 
@@ -45,83 +45,95 @@ Full Stack Software Engineer:
 
 ++European Home Deliveries (2024-2025)++
 
-Implantación de SaltOS 4 en entornos GNU/Linux:
-- Integré SaltOS 4 en todas las áreas de negocio de la compañía.
+Desarrollo de software en GNU/Linux:
+- Integración de SaltOS 4 en todas las áreas de negocio de la compañía.
 
 
 ++Profesional independiente (2022-2025)++
 
-Arquitectura y desarrollo de SaltOS 4:
-- Diseñé y desarrollé el framework de SaltOS 4 con un backend en PHP, un frontend en JavaScript y una API REST que intercambia datos en JSON.
-- Adapté SaltOS y RhinOS a nuevas versiones de PHP y actualicé sus bibliotecas de terceros.
-- Migré SaltOS Server de CentOS 7 a Debian.
+Desarrollo en GNU/Linux y evolución de SaltOS y RhinOS:
+- Adaptación de SaltOS y RhinOS a las últimas versiones de PHP y actualización de las librerías de terceros.
+- Diseño y desarrollo del framework SaltOS 4, con backend en PHP, frontend en JavaScript y una API REST que intercambia datos en JSON.
+- Migración de SaltOS Server de CentOS 7 a las últimas versiones de Debian.
 
 
 ++AB Custom Transports & Logistics, S.L. (2019-2022)++
 
-Automatización de procesos logísticos y reparto de última milla:
-- Desarrollé una aplicación web que permite a los conductores gestionar entregas sin conexión a internet.
-- Trabajé en la optimización de rutas y la gestión de citas en línea.
-- Integré SaltOS en todas las áreas de negocio y lo conecté con el ERP existente mediante una réplica de SQL Server en MariaDB.
-- Automaticé el reconocimiento de documentos mediante OCR, códigos de barras y códigos QR.
-- Desarrollé un sistema de impresión de etiquetas con Raspberry Pi.
+Desarrollo de aplicaciones logísticas en GNU/Linux e integración de SaltOS:
+- Desarrollo de una aplicación móvil para que los chóferes gestionen las entregas de última milla incluso sin conexión a internet.
+- Optimización de rutas con IA y gestión de citas de entrega en línea.
+- Integración de SaltOS en todas las áreas de negocio de la compañía.
+- Conexión de SaltOS con el antiguo ERP de la compañía mediante la réplica de datos de SQL Server en MariaDB.
+- Reconocimiento de documentos mediante OCR, códigos de barras y códigos QR.
+- Automatización de procesos con sistemas empotrados basados en Raspberry Pi.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2011-2019)++
 
 Control robótico de telescopios en GNU/Linux:
-- Desarrollé OpenROCS 2.0, software libre para controlar los telescopios TJO y SQT.
-- Adapté IndiCCD para controlar varias cámaras Andor y desarrollé interfaces para el SQT, la cámara Allsky y el telescopio IEEC-CSIC.
-- Desarrollé MUR para el envío de propuestas de observación astronómica y los portales del TJO, el ICE y el IEEC.
+- Desarrollo de OpenROCS 2.0 (GPL-3.0) para controlar los telescopios TJO y SQT.
+- Desarrollo de los portales www.oadm.cat para la divulgación del TJO, www.ice.csic.es para el ICE y www.ieec.cat para el IEEC.
+- Desarrollo de MUR para el envío de propuestas de observación astronómica vía web.
+- Fork de IndiCCD para el control simultáneo de varias cámaras Andor.
+- Desarrollo de la interfaz y del sistema de control del telescopio SQT, la cámara Allsky y el telescopio IEEC-CSIC.
 
 
 ++Wide Spectrum Software Solutions (2007-2011 en Dept. I+D)++
 
-I+D en software libre, instrumentación científica y aplicaciones web:
-- Dirigí el desarrollo de SaltOS y RhinOS y su publicación bajo licencia GPL-3.0.
-- Realicé pruebas unitarias de un componente de LISA Pathfinder para NTE/ESA.
-- Mejoré las versiones 2 y 3 de GOLD-RTR para el IEEC.
-- Desarrollé portales web y tiendas en línea.
+Desarrollo en GNU/Linux y Mono, firmware y aplicaciones para PDA y web:
+- Desarrollo y publicación de SaltOS y RhinOS bajo licencia GPL-3.0.
+- Pruebas unitarias de un componente de LISA Pathfinder para NTE/ESA.
+- Mejoras en las versiones 2 y 3 de GOLD-RTR para el IEEC.
+- Desarrollo de portales web y tiendas en línea para diversos clientes.
 
 
 ++Enfasystem (2006-2007 en Dept. I+D)++
 
-Aplicaciones web en Linux, Apache, MySQL y PHP:
-- Mejoré el panel de administración y desarrollé los proyectos Mecano y DBMailer.
-- Colaboré con el IEEC en los proyectos PARIS y GOLD-RTR.
+Desarrollo de aplicaciones web en entornos LAMP (Linux, Apache, MySQL y PHP):
+- Mejoras en el panel de control de ADMIN.
+- Desarrollo de Mecano para la generación de sitios web dinámicos.
+- Desarrollo de DBMailer para el envío masivo de correo electrónico.
+- Colaboración con el IEEC en los proyectos PARIS y GOLD-RTR.
 
 
 ++Ingeniería de la Información, IN2 (2005-2006 como jefe de equipo)++
 
-Dirección de equipo y desarrollo en GNU/Linux y Windows CE:
-- Programé aplicaciones para PDA con eMbedded Visual C++ 3.0.
-- Trabajé con C++, PHP, .NET, MySQL, Oracle y herramientas de seguridad como Snort.
+Desarrollo de software para GNU/Linux y Windows CE:
+- Uso de herramientas de seguridad como Snort.
+- Desarrollo de aplicaciones para PDA con eMbedded Visual C++ 3.0.
+- Programación en C++, PHP y .NET.
+- Uso de sistemas de gestión de bases de datos como MySQL y Oracle.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2001-2005)++
 
 Instrumentación científica y desarrollo de software en Unix:
-- Diseñé hardware y desarrollé controladores de dispositivos.
-- Planifiqué y desarrollé aplicaciones en C con GTK, Tcl/Tk y tcsh.
+- Diseño e implementación de hardware y desarrollo de drivers.
+- Planificación y desarrollo de software para proyectos de investigación.
+- Programación en C con GTK y desarrollo de scripts en Tcl/Tk y tcsh.
 
 
 ++Univ. Politècnica de Catalunya, Dept. de Física Aplicada (1999-2001)++
 
-Administración de sistemas Unix y Windows y desarrollo de software:
-- Realicé auditorías de seguridad, implanté medidas de protección de red y presté soporte a los usuarios.
-- Desarrollé y mantuve la intranet del departamento.
-- Desarrollé aplicaciones de modelización y evaluación acústica para el Departament de Medi Ambient de la Generalitat de Catalunya.
-- Colaboré con la asociación WAFAE.
+Administración de sistemas Unix y Windows y desarrollo de aplicaciones:
+- Implementación de medidas de seguridad en la red del departamento mediante SSL.
+- Auditorías de seguridad de los sistemas informáticos del departamento.
+- Desarrollo y mantenimiento de la intranet del departamento.
+- Desarrollo de las aplicaciones de acústica SIGMA y NivAval para el Departament de Medi Ambient de la Generalitat de Catalunya.
+- Colaboraciones con la asociación WAFAE.
+- Soporte técnico a los usuarios.
 
 
-+Software libre e investigación+
++Acerca de mí+
 
-- Soy el creador de [SaltOS https://github.com/josepsanzcamp/SaltOS/] y [RhinOS https://github.com/josepsanzcamp/RhinOS/]. Con SaltOS desarrollo aplicaciones de gestión empresarial. RhinOS es un framework para crear portales web.
-- En el IEEC y la UPC trabajé en instrumentación científica, automatización y tratamiento de datos. En logística he aplicado técnicas de planificación con STRIPS y PDDL.
-- He programado sistemas empotrados con Altera, Xilinx, Arduino, Raspberry Pi y Trio Motion.
-- He contribuido a proyectos como PHP, phpMyAdmin, Mroonga, MuseScore, TCPDF y PDF.js.
-- He formado parte de la junta directiva de CatPL y he impartido charlas sobre software libre.
-- También he publicado el [código fuente https://github.com/josepsanzcamp/gralla/] de [gralla.josepsanz.net https://gralla.josepsanz.net], una colección de partituras y audios para gralla.
+- A lo largo de mi carrera profesional he realizado tareas de investigación, desarrollo e innovación (I+D+i).
+- Llevo más de 25 años trabajando en Unix y GNU/Linux. He participado en proyectos de automatización y procesado masivo de datos (OpenROCS, control de motores y telescopios). He desarrollado backends y frontends para SaltOS, RhinOS y aplicaciones web y de escritorio a medida. También he programado sistemas empotrados con Altera, Xilinx, Arduino, Raspberry Pi y Trio Motion.
+- En Wide Spectrum Software Solutions dirigí los proyectos [SaltOS https://github.com/josepsanzcamp/SaltOS/] y [RhinOS https://github.com/josepsanzcamp/RhinOS/] y su publicación bajo licencia GPL-3.0. Actualmente sigo desarrollando ambos proyectos.
+- He formado parte de la junta directiva de CatPL, asociación de empresas catalanas de software libre, y he impartido charlas sobre software libre.
+- He trabajado en investigación en el Institut d’Estudis Espacials de Catalunya y en el Departamento de Física Aplicada de la Universitat Politècnica de Catalunya.
+- En el sector logístico he trabajado en la optimización y automatización de procesos con STRIPS y PDDL.
+- He publicado en [GitHub https://github.com/josepsanzcamp/gralla/] el código de [gralla.josepsanz.net https://gralla.josepsanz.net], una web de partituras y audios para gralla.
+- También he hecho contribuciones a proyectos de software libre como phpMyAdmin, Mroonga, MuseScore, PHP, jQuery UI, jquery-timepicker, TCPDF, WarnockPDF, root-ro, handsontable, masonry, hhvm, jGrowl, sqlite-for-piwik, webapp-xul-wrapper, php-osx, jsmin-php, jquery-grab-bag, PDF.js, Columnizer-jQuery-Plugin.
 
 
 +Idiomas+
@@ -133,21 +145,21 @@ Administración de sistemas Unix y Windows y desarrollo de software:
 
 +Palabras clave+
 
-- Sistemas operativos: GNU/Linux, Unix Solaris, HP-UX, Slackware, CentOS, Debian, Ubuntu, Red Hat, Fedora, LAMP, Microsoft, Raspbian
+- Sistemas operativos: GNU/Linux, Unix, Solaris, HP-UX, Slackware, CentOS, Debian, Ubuntu, Red Hat, Fedora, Microsoft Windows, Raspbian
 - Bases de datos: MySQL, PostgreSQL, Oracle, SQL Server, MariaDB, SQLite, Mroonga
-- Servicios: Samba, Apache, FTP, HTTP, SSH, Crontab, Docker
-- Programación: Visual Basic, Visual C++, C, GTK, PHP, TCSH, TCL/TK, LaTeX, Embedded Visual C++, Shell Scripts, Python, C++, .NET, XSLT, ANSI C, MONO, WEB, HTML, JavaScript, CSS, Ajax, Vanilla JS
-- Programas: WordPress, EzPublish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, jQuery UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
-- Sistemas empotrados: PLC, FPGA, Altera, TETRA, PDA, NIOS, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPI, RTOS, Trio Motion
-- Proyectos: SaltOS, RhinOS, OpenROCS
+- Servicios: Samba, Apache, FTP, HTTP, SSH, cron, LAMP, Docker
+- Programación: Visual Basic, Visual C++, C, GTK, PHP, tcsh, Tcl/Tk, LaTeX, eMbedded Visual C++, Shell, Python, C++, .NET, XSLT, ANSI C, Mono, Web, HTML, JavaScript, CSS, AJAX, Vanilla JS
+- Programas: WordPress, eZ Publish, VLC, Snort, GIS, Adobe OnSiteView, TomTom, jQuery UI, Bootstrap, TinyMCE, CKEditor, Composer, Make
+- Sistemas empotrados: PLC, FPGA, Altera, TETRA, PDA, Nios II, Xilinx, MicroBlaze, LEON3, Firmware, Raspberry Pi, RPi, RTOS, Trio Motion
+- Proyectos: SaltOS, RhinOS, OpenROCS, IndiCCD, MUR
 - Licencias: GPL, MIT, BSD, Open Source, Free Software
-- Logística: CitasWEB, Maps, Rutas, Transfers, Tracking, Última milla, Entregas, Logística inversa, Recogidas, B2B, B2C, C2C, Orders, Parcels, IA, Call Center, ERP, CMS, OCR, QR, Codebar
-- Protocolos: TCP/IP, UDP/IP, SSL, WebService, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
-- Integración: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, RSS, ATOM, JSON, YAML
-- Tecnologías: Bluetooth, GPS, Ethernet, GPRS, Wi-Fi, RS232
+- Logística: CitasWEB, mapas, rutas, traslados, seguimiento, última milla, entregas, logística inversa, recogidas, B2B, B2C, C2C, pedidos, bultos, IA, atención telefónica, ERP, CMS, OCR, QR, códigos de barras
+- Protocolos: TCP/IP, UDP/IP, SSL, Web services, REST, SNMP, NMEA, RFID, DMA, SOAP, DHCP, API, SMS, Email
+- Integración: CSV, Excel, XML, Bytes, EDI, PDF, JPEG, TIFF, RSS, Atom, JSON, YAML
+- Tecnologías: Bluetooth, GPS, Ethernet, GPRS, Wi-Fi, RS-232
 - Calidad: Unit test, Validation test, Cantata, Jest, Puppeteer, Bazaar, Subversion, Git, PHPStan, phpcs, PHPUnit, phploc, phpmd, phpdoc
 - Astronomía: Vaisala, INDI, Rain detector, Previstorm, Cloud Sensor, Davis Weather Station, PbCdlComm, XmCCD, IndiCCD, Andor, Finger Lakes Instruments, APOGEE, APC, ROS, SBIG, Meade Telescope, Baader Dome, Allsky
-- Otros: Reports, Real Time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoría, DoS
+- Otros: Reports, Real time, Oscilloscope, LOPD, Frontend, Backend, Parser, MVC, Mailing, Online, E-Learning, SDK, Auditoría, DoS
 
 
 [newpage]
@@ -182,31 +194,29 @@ Administración de sistemas Unix y Windows y desarrollo de software:
 [experience]
 
 
-La optimización de rutas se basaba en técnicas de inteligencia artificial.
-
 +++Proyecto aplicación móvil de última milla+++
 
-Desarrollar aplicación que funcione en móviles para que el chofer pueda hacer el servicio de última milla:
-- La aplicación funciona con conexión a internet solo para la carga de datos, después puede funcionar sin internet
-- El envío de información a la base se realiza de forma asincrona cuando hay conexión a internet.
-- No requiere instalación, es un webapp 100% funcional offline usando técnicas de control de cache y local storage.
-- Envío de la ruta al dispositivo del chofer usando email y/o SMS.
-- control de la llegada del chofer a la base y la carga del camión antes de iniciar la rutas.
-- Envío de avisos automáticos a los destinatarios antes de ir a cada servicio.
-- Control de la llegada, salida, estado de la entrega, envío de fotos, comentarios, todo esto por expedición y/o por bulto.
+Desarrollo de una aplicación móvil para que los chóferes gestionen las entregas de última milla:
+- La aplicación solo necesita conexión a internet para cargar los datos. Después puede funcionar sin conexión.
+- Envío asíncrono de la información a la base cuando hay conexión a internet.
+- No requiere instalación. Es una aplicación web 100% funcional sin conexión mediante el uso de caché y almacenamiento local (local storage).
+- Envío de la ruta al dispositivo del chófer por correo electrónico y/o SMS.
+- Control de la llegada del chófer a la base y de la carga del camión antes de iniciar las rutas.
+- Envío automático de avisos a los destinatarios antes de cada entrega.
+- Registro de llegadas, salidas y estado de la entrega, con envío de fotos y comentarios por expedición y/o por bulto.
 
 
 [images/proyecto_aplicacion_movil_ultima_milla.jpg]
 
-+++Proyecto concertación citas online+++
++++Proyecto de concertación de citas en línea+++
 
-Desarrollo del conjunto de aplicaciones para que los destinatarios puedan concertar citas online:
+Desarrollo de aplicaciones para que los destinatarios puedan concertar citas de entrega en línea:
 - Definición de plataformas, zonas de reparto, camiones de distribución y clientes.
 - Programación de las aplicaciones de expediciones, rutas y call center.
-- Definición de los extras como festividades, tipos de servicios, transfers, configuración genérica, ...
-- Integración de la app de concertación de citas con la web de la compañía.
-- Programar el envío de comunicaciones mediante correos electrónicos y SMSs a los destinatarios.
-- Generación de etiquetas, albaranes y hojas de rutas para los almacenes y los dept. de tráfico.
+- Definición de extras como festivos, tipos de servicio, transfers, configuración genérica, etc.
+- Integración de la aplicación de gestión de citas en la web de la compañía.
+- Programación del envío de correos electrónicos y SMS a los destinatarios.
+- Generación de etiquetas, albaranes y hojas de ruta para los almacenes y los departamentos de tráfico.
 
 
 [images/proyecto_concertacion_citas_online1.jpg]
@@ -217,44 +227,44 @@ Desarrollo del conjunto de aplicaciones para que los destinatarios puedan concer
 
 +++Proyecto impresoras de etiquetas mediante Raspberry Pi+++
 
-Desarrollo de un pack basado en impresora de etiquetas + Raspberry Pi para uso remoto:
-- Conexión a la red de la empresa host mediante cable de red y DHCP.
-- Permite al cliente conectarse por FTP y WEB a la RPI para dejar ficheros de importación.
+Desarrollo de un sistema de impresión remota con una impresora de etiquetas y una Raspberry Pi:
+- Conexión a la red de la empresa anfitriona mediante cable de red y DHCP.
+- Acceso del cliente a la Raspberry Pi por FTP o vía web para subir ficheros de importación.
 - Envío automático de ficheros de importación al sistema informático central.
-- Recepción e impresión de las etiquetas de los bultos importados en tiempo real.
-- Ideal para clientes y almacenes que deben etiquetar con las etiquetas de la compañía.
+- Recepción e impresión en tiempo real de las etiquetas de los bultos importados.
+- Pensado para clientes y almacenes que deben utilizar las etiquetas de la compañía.
 
 
 [images/proyecto_impresoras_etiquetas_mediante_raspverry_pi1.jpg]
 
 [images/proyecto_impresoras_etiquetas_mediante_raspverry_pi2.jpg]
 
-+++Proyecto réplica SQLServer en MariaDB+++
++++Proyecto réplica SQL Server en MariaDB+++
 
-Tener una réplica del SQLServer en MariaDB para facilitar las consultas desde SaltOS:
-- Desarrollar un driver en SaltOS para acceder a SQLServer.
-- Programar sistema para la inicialización de las tablas deseadas.
-- Programar control de las tablas para detectar inserts, updates y deletes en el SQLServer.
-- Aplicar las actualizaciones en MariaDB de forma periódica y validar la integridad de los datos.
+Réplica de datos de SQL Server en MariaDB para facilitar las consultas desde SaltOS:
+- Desarrollo de un driver de acceso a SQL Server desde SaltOS.
+- Programación de la carga inicial de las tablas seleccionadas.
+- Monitorización de las tablas de SQL Server para detectar inserts, updates y deletes.
+- Actualización periódica de MariaDB y validación de la integridad de los datos.
 
 
 +++Proyecto subida de documentación+++
 
-Desarrollo de un mecano que permita subir documentación al antiguo ERP de la compañía:
-- Subida de documentos PDFs y imágenes en formato JPEG y TIFF con múltiples capas.
-- Los documentos se pueden identificar si el nombre del fichero contiene el albarán o el viaje.
-- Es posible detectar el albarán o viaje mediante el código de barras que llevan todos los documentos.
-- Los errores en caso de fallo en la detección se reportan en una carpeta de error.
-- Generación de registros para trazar errores y aplicación para consultar el estado de cada documento.
+Desarrollo de un mecanismo para subir documentación al antiguo ERP de la compañía:
+- Subida de documentos PDF e imágenes en formato JPEG y TIFF con múltiples capas.
+- Identificación del albarán o del viaje a partir del nombre del fichero.
+- Detección del albarán o del viaje mediante el código de barras del documento.
+- Los fallos de detección se registran en una carpeta de errores.
+- Registro de errores y desarrollo de una aplicación para consultar el estado de cada documento.
 
 
-+++Proyecto integraciones clientes+++
++++Proyecto de integración con clientes+++
 
-Sistema que permita la integración de los clientes con la importación genérica del antiguo ERP.
-- Sistema basado en plantillas para el mapeo de datos de entrada con los del antiguo ERP.
+Integración de los datos de los clientes en el proceso de importación genérica del antiguo ERP:
+- Definición de plantillas para relacionar los campos de entrada con los del antiguo ERP.
 - Mejoras en el soporte de importaciones de SaltOS (ficheros CSV, Excel, XML, Bytes y EDI).
-- Programación de una app de consultas para monitorizar el estado de cada importación.
-- Generación automática de reports y fluxs outs para el retorno de información a los clientes.
+- Desarrollo de una aplicación para consultar el estado de cada importación.
+- Generación automática de informes y flujos de salida para devolver información a los clientes.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2011-2019)++
@@ -266,8 +276,8 @@ Sistema que permita la integración de los clientes con la importación genéric
 
 Desarrollo del portal web del IEEC:
 - Basado en el framework RhinOS.
-- Transferencia de datos con las bases de datos de las unidades que forman el instituto.
-- Diseño que se adapta a ordenadores y dispositivos móviles.
+- Intercambio de datos con las bases de datos de las unidades del instituto.
+- Diseño adaptable a ordenadores y dispositivos móviles.
 - Migración de contenidos de WordPress al nuevo portal web.
 - http://www.ieec.cat/
 
@@ -278,8 +288,8 @@ Desarrollo del portal web del IEEC:
 
 Desarrollo del portal web del ICE:
 - Basado en el framework RhinOS.
-- Transferencia de datos con las bases de datos de las unidades que forman el instituto.
-- Diseño que se adapta a ordenadores y dispositivos móviles.
+- Intercambio de datos con las bases de datos de las unidades del instituto.
+- Diseño adaptable a ordenadores y dispositivos móviles.
 - Migración de contenidos de WordPress al nuevo portal web.
 - http://www.ice.csic.es/
 
@@ -290,71 +300,71 @@ Desarrollo del portal web del ICE:
 
 +++Proyecto telescopio IEEC-CSIC+++
 
-Proyecto para automatizar el telescopio astronómico IEEC-CSIC:
-- Sistema de control basado en el software de control OpenROCS 2.0.
+Automatización del telescopio astronómico IEEC-CSIC:
+- Sistema de control basado en OpenROCS 2.0.
 - Control de los dispositivos mediante el estándar industrial ROS.
-- Desarrollo del interfaz gráfico de usuario para control el sistema completo.
-- Se controla un telescopio Meade, una cúpula Baader, una pdu APC, una estación meteorológica Vaisala, un cloud sensor y una cámara SBIG.
-- El control se hace empleando únicamente una Raspberry Pi.
+- Desarrollo de la interfaz gráfica de usuario para controlar todo el sistema.
+- Dispositivos controlados: un telescopio Meade, una cúpula Baader, una PDU APC, una estación meteorológica Vaisala, un sensor de nubes y una cámara SBIG.
+- Control de todo el sistema desde una única Raspberry Pi.
 
 
 [images/proyecto_telescopio_ieec_csic.jpg]
 
 +++Proyecto cámara Allsky+++
 
-Proyecto para automatizar la cámara Allsky del IEEC:
-- Sistema de control basado en el software de control OpenROCS 2.0.
-- Control de los dispositivos mediante protocolos SNMP y INDI.
+Automatización de la cámara Allsky del IEEC:
+- Sistema de control basado en OpenROCS 2.0.
+- Control de los dispositivos mediante los protocolos SNMP e INDI.
 - Programación de un driver para la comunicación con un PLC industrial Siemens.
-- Desarrollo del interfaz gráfico de usuario para monitorizar el sistema completo.
-- Se controla un heater, un fan, una pdu APC y una cámara APOGEE.
+- Desarrollo de la interfaz gráfica de usuario para monitorizar todo el sistema.
+- Dispositivos controlados: un calefactor, un ventilador, una PDU APC y una cámara APOGEE.
 
 
 [images/proyecto_camara_allsky.jpg]
 
 +++Proyecto telescopio SQT+++
 
-Proyecto para automatizar el telescopio astronómico SQT:
-- La instalación de los sistemas operativos en los dos ordenadores de control (nominal y redundante).
-- El desarrollo de algunos paquetes de control como el control de la cúpula y el segundo motor de enfoque.
-- La instalación de algunos paquetes de software específicos como talon, OpenROCS y IndiCCD para operar el telescopio y los instrumentos.
-- Desarrollar la interfaz gráfica de usuario para permitir la supervisión remota (útil en el proceso de puesta en marcha).
+Automatización del telescopio astronómico SQT:
+- Instalación de los sistemas operativos en los dos ordenadores de control (nominal y redundante).
+- Desarrollo de paquetes de control para la cúpula y el segundo motor de enfoque, entre otros.
+- Instalación de paquetes de software como Talon, OpenROCS e IndiCCD para operar el telescopio y los instrumentos.
+- Desarrollo de la interfaz gráfica de usuario para la supervisión remota durante la puesta en marcha.
 
 
 [images/proyecto_telescopio_sqt.jpg]
 
 +++Proyecto driver IndiCCD+++
 
-Fork del proyecto XmCCD v.4.2.1:
-- Mejoras en el control de cámaras (indiccd).
+Fork del proyecto XmCCD 4.2.1:
+- Mejoras en el control de cámaras (IndiCCD).
 - Soporte para cámaras Andor y Finger Lakes Instruments.
-- Soporte para control simultaneo de múltiples cámaras.
+- Soporte para el control simultáneo de múltiples cámaras.
 
 
 +++Proyecto MUR+++
 
-Proyecto para la publicación de una aplicación online que permita el envío de propuestas de observación astronómicas.
+Aplicación web para el envío de propuestas de observación astronómica:
 - Diseño y implementación de un portal web corporativo con zona privada y roles de usuario.
-- Crear modelo de broadcasting de las webcams del OAdM (usando VLC) para evitar DoS.
-- Especificación del modelo de datos para guardar los datos de las diferentes fases de una propuesta.
-- Especificación del lenguaje de definición de secuencias de observación (usando el concepto de toi).
-- Implementación de herramientas para la validación y representación gráfica de las ecuaciones de secuencias.
-- Front-end para los diversos roles que intervienen en las diferentes fases de aceptación de propuestas (admin/CAT)
+- Creación de un modelo de difusión de las cámaras web del OAdM con VLC para evitar ataques de denegación de servicio (DoS).
+- Definición del modelo de datos para registrar las distintas fases de cada propuesta.
+- Definición de un lenguaje para especificar secuencias de observación a partir del concepto de toi.
+- Desarrollo de herramientas para validar y representar gráficamente las ecuaciones de las secuencias.
+- Desarrollo del frontend para los roles que intervienen en la evaluación de propuestas (admin/CAT).
 
 
 [images/proyecto_mur.jpg]
 
 +++Proyecto OAdM/TJO+++
 
-Mejoras en la infraestructura, así como en las diferentes partes de software que intervienen:
-- Auditoría y puesta en marcha del software PbCdlComm para la recolección de datos de la weather station del SMC.
-- Programación de drivers para la comunicación con equipos hardware:
-  - DAVIS Weather station.
+Mejoras en la infraestructura y en los distintos componentes de software:
+- Auditoría y puesta en marcha del software PbCdlComm para la recogida de datos de la estación meteorológica del SMC.
+- Programación de drivers para la comunicación con los siguientes equipos:
+  - Estación meteorológica Davis.
   - Previstorm.
-  - Boltwood Cloud Sensor II (using the BWCloudSensorII code).
-  - Rain detector.
-  - Vaisala (using the Indi protocol).
-- Configuración de un servidor SNMP para la publicación de todos los datos obtenidos con los drivers anteriores.
+  - Boltwood Cloud Sensor II (con el código de BWCloudSensorII).
+  - Detector de lluvia.
+  - Vaisala (mediante el protocolo INDI).
+- Configuración de un servidor SNMP para publicar los datos recogidos por los drivers.
 - Mejoras en la configuración y distribución de los equipos de red.
 - http://www.oadm.cat/
 
@@ -363,13 +373,13 @@ Mejoras en la infraestructura, así como en las diferentes partes de software qu
 
 +++Proyecto OpenROCS v2.0+++
 
-Software para el control desatendido del telescopio astronómico TJO (OAdM) y SQT.
-- Diseño, implementación y test del software de control.
-- Servidor: Atiende las peticiones del puerto 2323 proporcionando un almacenamiento remoto que es accesible mediante comandos predefinidos.
-- Broadcast: Permite sincronizar OpenROCS remotos mediante broadcasting.
-- Monitor: la principal tarea de este servicio es mantener actualizado el SDP y HK para ser utilizado por el scheduler.
-- Scheduler: permite ejecutar las acciones que controla el telescopio cuando cambia el SDP o el HK.
-- Este proyecto se ha liberado bajo licencia GPL-3.0
+Software para el control desatendido de los telescopios astronómicos TJO (OAdM) y SQT:
+- Diseño, implementación y pruebas del software de control.
+- Servidor: atiende las peticiones del puerto 2323 y proporciona almacenamiento remoto mediante comandos predefinidos.
+- Broadcast: sincroniza las instancias remotas de OpenROCS mediante mensajes de difusión.
+- Monitor: mantiene actualizados el SDP y el HK para el scheduler.
+- Scheduler: ejecuta las acciones de control del telescopio cuando cambia el SDP o el HK.
+- Este proyecto se ha liberado bajo licencia GPL-3.0.
 - https://sourceforge.net/projects/openrocs/
 - https://upcommons.upc.edu/handle/2099.1/26215
 - https://github.com/josepsanzcamp/OpenROCS
@@ -384,85 +394,83 @@ Software para el control desatendido del telescopio astronómico TJO (OAdM) y SQ
 [experience]
 
 
-También trabajé con GNU/Linux, Mono, firmware y aplicaciones para PDA.
-
 +++NTE/ESA - Proyecto LTPS+++
 
-RRHH para SW del proyecto LTPS:
-- Tareas de unit-test en ANSI C
-- Tareas de validation-test en Python
+Recursos humanos para el software del proyecto LTPS:
+- Pruebas unitarias en ANSI C.
+- Pruebas de validación en Python.
 
 
 +++IEEC - Proyecto GOLD_RTR v2.0+++
 
 Mejoras en el software de control del GOLD-RTR:
-- Creación de 2 roles de trabajo (usuario y administrador)
-- Modificación del modelo de cálculo predictivo de satélites GPS
-- Generación de la documentación correspondiente
+- Creación de dos roles (usuario y administrador).
+- Modificación del modelo de cálculo predictivo de satélites GPS.
+- Generación de la documentación correspondiente.
 
 
 +++IEEC - Proyecto GOLD_RTR live CD+++
 
-LiveCD con instalador para facilitar tareas en campañas:
-- Permite trabajar sobre LiveCD o instalarse con wizard sobre HDD.
-- Útil para una restauración rápida de todo el sistema.
+Live CD con instalador para las campañas de campo:
+- Permite trabajar desde el Live CD o instalar el sistema en el disco duro mediante un asistente.
+- Restauración rápida de todo el sistema.
 
 
 +++IEEC - Proyecto GOLD_RTR v3.0+++
 
-Para poder realizar campañas de experimentos en la ANTARTIDA, es necesario que el sistema sea autónomo y pueda trabajar a distancia con y sin comunicaciones en modo no asistido:
-- Mejoras en el software de control del GOLD-RTR
-- Integración de un nuevo algoritmo de integración de los waveforms
-- Validación del nuevo algoritmo mediante unit-test y validation-test.
-- Generación de la documentación correspondiente
-- Creación de un scheduler de control
-- Gestión del scheduler mediante ficheros de pseudo-lenguaje
-- Integración con SVN para sincronizar comandos y resultados
-- Sistema de notificaciones para controlar el estado de los experimentos
-- Instalación del sistema de control basado en scheduler
-- Generación de la documentación correspondiente
+Para realizar campañas de experimentos en la Antártida, el sistema debe ser autónomo y poder trabajar a distancia en modo desatendido, con o sin comunicaciones:
+- Mejoras en el software de control del GOLD-RTR.
+- Incorporación de un nuevo algoritmo de integración de formas de onda.
+- Verificación del nuevo algoritmo mediante pruebas unitarias y de validación.
+- Generación de la documentación correspondiente.
+- Creación de un scheduler de control.
+- Configuración del scheduler mediante ficheros escritos en un pseudolenguaje.
+- Integración con SVN para sincronizar comandos y resultados.
+- Sistema de notificaciones para controlar el estado de los experimentos.
+- Instalación del sistema de control basado en el scheduler.
+- Generación de la documentación correspondiente.
 
 
 +++ISEC AUDITORS - Proyecto WIPS MANAGER+++
 
-Desarrollo de una aplicación de gestión de seguridad de servidores online:
-- Importación y gestión de los logs del servidor apache
-- Generación de reports y alarmas de seguridad
-- Aplicación de tipo multi-usuario, multi-servidor y multi-rol.
+Desarrollo de una aplicación para gestionar la seguridad de los servidores en línea:
+- Importación y gestión de los logs del servidor Apache.
+- Generación de informes y alarmas de seguridad.
+- Soporte para múltiples usuarios, servidores y roles.
 
 
 [images/isec_auditors_proyecto_wips_manager.jpg]
 
 +++AXA Winterthur - Proyecto Seguimientos+++
 
-Varias aplicaciones online:
-- Sistema de seguimiento on-line de campañas (entorno LAMP)
-- Tienda online para el Club AXA
+Varias aplicaciones en línea:
+- Sistema de seguimiento en línea de campañas (entorno LAMP).
+- Tienda en línea para el Club AXA.
 
 
 +++VUELING - Proyecto PUNTO 2+++
 
-Mejoras funcionales proyecto Punto 2.
+Mejoras funcionales del proyecto Punto 2.
 
 +++AIDA CENTRE - Proyecto PDA HORMIPRESA+++
 
-Aplicación para uso en dispositivos móviles de gestión de procesos:
-- Integración de lector RFID para lectura de tags pasivos.
-- Modos de trabajo con redes GPRS y WIFI y conectividad con sistemas desktop.
-- Aplicación de escritorio para sincronización de datos
+Aplicación de gestión de procesos para dispositivos móviles:
+- Integración de un lector RFID para identificar etiquetas pasivas.
+- Modos de trabajo con redes GPRS y Wi-Fi y conectividad con equipos de escritorio.
+- Desarrollo de una aplicación de escritorio para sincronizar los datos.
 
 
 [images/aida_centre_proyecto_pda_hormipresa.jpg]
 
 +++WS3 - Proyecto SaltOS (www.saltos.org)+++
 
-Desarrollo de un framework para desarrollar aplicaciones on-line:
-- Basado en la tecnología XML+XSL sobre entorno LAMP.
+Desarrollo de un framework para crear aplicaciones en línea:
+- Uso de XML y XSL en un entorno LAMP.
 - Integración del sistema de gestión para PYMES.
 - Gestión de permisos en cada capa del sistema.
-- Aplicaciones como: gestor de correo, gestor documental, cliente RSS+ATOM y más...
-- Entorno personalizable basado en Jquery-UI
-- Este proyecto se ha liberado bajo licencia GPL-3.0
+- Integración de un gestor de correo, un gestor documental y un cliente RSS y Atom, entre otras aplicaciones.
+- Entorno personalizable basado en jQuery UI.
+- Este proyecto se ha liberado bajo licencia GPL-3.0.
 - Actualmente sigo con el desarrollo de este proyecto por mi cuenta.
 - https://www.saltos.org/
 - https://github.com/josepsanzcamp/SaltOS/
@@ -475,12 +483,12 @@ Desarrollo de un framework para desarrollar aplicaciones on-line:
 
 +++WS3 - Proyecto RhinOS (www.saltos.org/rhinos)+++
 
-Desarrollo de un framework para desarrollar portales web:
-- Sobre entorno LAMP.
-- Incluye 2 capas (CMS y CPS).
-- Pseudo-código para la interpretación de plantillas RhinOS.
-- Separación de las capas lógicas (presentación y negocio)
-- Este proyecto se ha liberado bajo licencia GPL-3.0
+Desarrollo de un framework para crear portales web:
+- Diseño para entornos LAMP.
+- Arquitectura de dos capas (CMS y CPS).
+- Pseudocódigo para la interpretación de plantillas RhinOS.
+- Separación de la capa de presentación y la lógica de negocio.
+- Este proyecto se ha liberado bajo licencia GPL-3.0.
 - Actualmente sigo con el desarrollo de este proyecto por mi cuenta.
 - https://github.com/josepsanzcamp/RhinOS/
 - https://sourceforge.net/projects/rhinos/
@@ -494,96 +502,96 @@ Desarrollo de un framework para desarrollar portales web:
 
 +++CVA - Proyecto SISAC+++
 
-Proyecto para la Agencia Catalana de l'Aigüa
-- Tiene por objetivo el servicio de atención al ciudadano.
-- Basado en EzPublish.
+Proyecto para la Agència Catalana de l’Aigua:
+- Servicio de atención al ciudadano.
+- Basado en eZ Publish.
 - Proyecto piloto para 2000 usuarios.
 
 
 +++IEEC - Proyecto GOLD-PRO+++
 
-Proyecto de desarrollo de software para sistema empotrado
-- Empleo de hardware XILINX
-- Programación de procesadores microBlaze
-- Programación de procesadores LEON3 (certificación para uso espacial)
-- Routing de comunicaciones ethernet a bajo nivel (raw data)
+Desarrollo de software para un sistema empotrado:
+- Empleo de hardware Xilinx.
+- Programación de procesadores MicroBlaze.
+- Programación de procesadores LEON3 (certificación para uso espacial).
+- Enrutamiento de comunicaciones Ethernet a bajo nivel (raw data).
 
 
 +++RETEVISION - Auditoría TRACEBOX+++
 
-Auditar un software desarrollado por HYR llamado TraceBox que ha sido personalizado para dar servicio a un cliente de Abertis Telecom:
-- Detectar la causa de los problemas de error en el streaming de video.
-- Plantear una solución viable de acuerdo al actual desarrollo existente.
-- Generar un informe técnico detallado del problema y propuestas.
-- Auditar la correcta implantación de la solución propuesta y aceptada
+Auditoría de TraceBox, software desarrollado por HYR y adaptado para un cliente de Abertis Telecom:
+- Identificación de la causa de los fallos en la transmisión de vídeo.
+- Propuesta de una solución viable y compatible con el desarrollo existente.
+- Elaboración de un informe técnico detallado sobre el problema y las soluciones propuestas.
+- Auditoría de la implantación de la solución aprobada.
 
 
 +++ALLIARIA (GRUPO IN2) - Proyecto FIR@KEY+++
 
-Proyecto para el control de acceso de ferias de Fira de Barcelona:
-- Desarrollo en VB6.0 empleando SOAP
-- Integración de lector RFID para identificación de usuarios
-- Wizard de instalación sin dependencias para sistemas Microsoft.
+Control de acceso a los certámenes de Fira de Barcelona:
+- Desarrollo en VB 6.0 empleando SOAP.
+- Integración de un lector RFID para la identificación de usuarios.
+- Asistente de instalación sin dependencias para sistemas Microsoft.
 
 
 +++Tienda online CADAICO+++
 
-Mejoras en la tienda online
+Mejoras en la tienda en línea.
 
 +++Portal web EUSS+++
 
 Portal web y intranets de este centro educativo:
-- Se ha empleado la tecnología RhinOS.
-- Se han realizado varios evolutivos con éxito.
-- Personalización de Moodle como aplicación de e-learning
+- Desarrollo con el framework RhinOS.
+- Incorporación de mejoras en sucesivas versiones del portal y las intranets.
+- Personalización de Moodle para la formación en línea.
 
 
 +++Portal web COACB+++
 
-Mejoras funcionales de sus portales corporativos
+Mejoras funcionales de sus portales corporativos.
 
 +++Portal web COLEGIO DE MEDIADORES DE SEGUROS+++
 
-Desarrollo a medida de una herramienta e-learning online
+Desarrollo a medida de una herramienta de formación en línea.
 
 +++Portal web VERTEX+++
 
-Desarrollo de su portal corporativo y intranet
+Desarrollo de su portal corporativo y intranet.
 
 +++Portal web APQ+++
 
-Desarrollo de su portal corporativo y intranet
+Desarrollo de su portal corporativo y intranet.
 
-+++Portal web y tienda online SEVIBE+++
++++Portal corporativo de SEVIBE+++
 
-Varias aplicaciones online:
-- Desarrollo de su portal corporativo
-- Portal web presencial
-- Aplicación de contratación online
-- Integración de Wordpress para la gestión de noticias
+Desarrollo del portal corporativo de SEVIBE:
+- Presentación del producto y de los servicios incluidos.
+- Formulario web para la contratación de los servicios.
+- Área de administración.
+- Integración de WordPress para la gestión de noticias.
 
 
 [images/portal_web_tienda_online_sevibe.jpg]
 
 +++Portal web Restaurante TRITON+++
 
-Desarrollo de su portal corporativo y intranet
-- Sistema de reservas online
+Desarrollo de su portal corporativo y intranet:
+- Sistema de reservas en línea.
 
 
 +++Portal web Escola d'Hostaleria de Castelldefels+++
 
-Desarrollo de su portal corporativo y intranet
+Desarrollo de su portal corporativo y intranet.
 
 [images/portal_web_escola_hosteleria_castelldefels.jpg]
 
 +++Tienda online TUTIENDADEVIDEOJUEGOS.COM+++
 
-Varias aplicaciones online:
-- Desarrollo de su portal corporativo, tienda y intranet
-- Sistema de importación de datos masivos
-- Sistema de envío de mailings masivos
-- Gestión personalizada de los gastos de envío
+Varias aplicaciones en línea:
+- Desarrollo de su portal corporativo, tienda y intranet.
+- Sistema de importación masiva de datos.
+- Sistema de envío masivo de correos electrónicos.
+- Gestión personalizada de los gastos de envío.
 
 
 [images/tienda_online_tu_tienda_de_videojuegos_com.jpg]
@@ -595,66 +603,66 @@ Varias aplicaciones online:
 
 +++Proyecto ADMIN (www.saltos.org/rhinos)+++
 
-Gestor de contenidos dinámico para aplicaciones on-line
-- Uso de software GPL como TinyMCE y otros
+Gestor de contenidos dinámico para aplicaciones en línea:
+- Uso de componentes bajo licencia GPL, entre ellos TinyMCE.
 
 
 +++Proyecto Mecano WEB (www.saltos.org/rhinos)+++
 
-Sistema para generar webs dinámicas con las siguientes características:
-- Programación usando arquitectura multinivel (plantillas y código)
-- Diseño e implementación del lenguaje de alto nivel
-- Generación de thumbs en tiempo real (imagenes)
-- Generación de contenidos multimedia en tiempo real (audio)
-- Generación de documentación en tiempo real (PDF)
+Sistema de generación de sitios web dinámicos:
+- Programación mediante una arquitectura multinivel (plantillas y código).
+- Diseño e implementación del lenguaje de alto nivel.
+- Generación de miniaturas de imágenes en tiempo real.
+- Generación de contenidos multimedia en tiempo real (audio).
+- Generación de documentos PDF en tiempo real.
 
 
 +++Proyecto DBMailer (www.saltos.org/rhinos)+++
 
-Sistema para envío masivo de correos electrónicos
-- Control mediante base de datos
-- Panel de control para mantenimiento
-- Control mediante crontab para detección de errores y caidas del sistema
+Sistema de envío masivo de correo electrónico:
+- Control de los envíos mediante una base de datos.
+- Panel de control para el mantenimiento del sistema.
+- Programación de tareas en crontab para detectar errores y caídas del sistema.
 
 
 +++Fundació EXIT - Proyecto portal social+++
 
 Portal de participación social:
-- Analisis y diseño de la base de datos para el proyecto
-- Implementación del panel de control para administración y coordinación de centro.
-- Cumplimiento de la LOPD (Ley Orgánica Española de Protección de Datos)
-- Control de calidad para los procesos de información
+- Análisis y diseño de la base de datos del proyecto.
+- Implementación del panel de control para la administración y coordinación del centro.
+- Cumplimiento de la LOPD (Ley Orgánica Española de Protección de Datos).
+- Control de calidad para los procesos de información.
 
 
 +++IEEC - Proyecto GOLD_RTR+++
 
 Software GOLD_RTR para el Institut d'Estudis Espacials de Catalunya:
-- Segmentación de los ficheros de configuración
-- Reconfiguración de las lineas de configuración según datos GPS
-- Mejoras del interface gráfico
+- Segmentación de los ficheros de configuración.
+- Reorganización de las líneas de configuración en función de los datos GPS.
+- Mejoras de la interfaz gráfica.
 
 
 +++IEEC - Proyecto PARIS SIGNAL PROCESSOR SUBSYSTEM+++
 
-Programación de un microprocesador NIOS2
-- Diseño e implementación de un programa para uP NIOS2 de ALTERA
-- Transmisión de más de 4Mbytes/seg usando conexión ethernet (UDP)
-- Parser para evaluación de comandos y validación de los mismos
-- Optimización de las librerías plugs de ALTERA para mejorar timmings
-- Control mediante osciloscopio digital para controlar timmings y garantizar el correcto funcionamiento
+Programación de un microprocesador Nios II:
+- Diseño e implementación de un programa para un microprocesador Nios II de Altera.
+- Transmisión de más de 4 MB/s por UDP sobre Ethernet.
+- Parser para evaluar y validar comandos.
+- Optimización de las librerías de comunicaciones de bajo nivel de Altera para mejorar los tiempos de transmisión.
+- Comprobación de los tiempos con un osciloscopio digital para garantizar el correcto funcionamiento.
 
 
-Programación de un software sobre GNU/Linux para recepción de tramas UDP
-- Diseño e implementación de un programa para recepción de tramas UDP
-- Validación de las tramas y chequeo de integridad de las mismas
-- Guardado de datos en disco local a alta velocidad (usando tecnología DMA)
+Desarrollo de software en GNU/Linux para la recepción de tramas UDP:
+- Diseño e implementación de un receptor de tramas UDP.
+- Validación de las tramas y comprobación de su integridad.
+- Escritura de datos a alta velocidad en disco local mediante DMA.
 
 
-Administración de sistemas para equipo de recepción de datos
-- Instalación de GNU/Linux Slackware 11.0
-- Configuración del sistema (quitar procesos innecesarios)
-- Instalación del software de recepción de tramas UDP
-- Calibración empírica y documento de certificación de resultados
+Administración de sistemas para el equipo de recepción de datos:
+- Instalación de GNU/Linux Slackware 11.0.
+- Configuración del sistema y desactivación de procesos innecesarios.
+- Instalación del software de recepción de tramas UDP.
+- Calibración empírica y documento de certificación de resultados.
 
 
 ++Ingeniería de la Información, IN2 (2005-2006 como jefe de equipo)++
@@ -664,51 +672,51 @@ Administración de sistemas para equipo de recepción de datos
 
 +++Proyecto SNIFFER+++
 
-Sistema para captura y control de comunicaciones para la red TETRA
-- Uso del software Snort para captura de tramas IP
-- Shell scripts usando Python
-- Descarga en tiempo real de datos usando protocolos FTP, HTTP
-- Generación de 'reports' usando tecnologías WEB.
+Sistema de captura y control de comunicaciones de la red TETRA:
+- Captura de tramas IP con Snort.
+- Shell scripts usando Python.
+- Descarga de datos en tiempo real mediante FTP y HTTP.
+- Generación de informes mediante tecnologías web.
 
 
 +++Proyecto IVP+++
 
-Software para mantenimiento urbano mediante PDA's
-- Uso de EVC++ usando el software de GIS Adobe OnSiteView
-- Comunicación con receptores GPS usando enlaces Bluetooth y NMEA 0183
-- Uso de librerías HP para integración de cámara en el software
-- IO de datos usando XML
+Software para mantenimiento urbano mediante PDA:
+- Uso de eMbedded Visual C++ con el software GIS Adobe OnSiteView.
+- Comunicación con receptores GPS mediante Bluetooth y el protocolo NMEA 0183.
+- Uso de librerías de HP para integrar la cámara en el software.
+- Entrada y salida de datos mediante XML.
 
 
 +++Proyecto WEB CONTROL+++
 
-Software para monitorización de estados de una red
-- Uso del protocolo SNMP v1.0 y v2.0
-- Programación en C para el demonio
-- Programación en PHP para el interface usuario
-- Uso de MySQL 4.0.23 para el salvado masivo de datos (demonio y web)
+Software para la monitorización del estado de una red:
+- Uso del protocolo SNMP v1.0 y v2.0.
+- Programación del demonio en C.
+- Programación en PHP de la interfaz de usuario.
+- Uso de MySQL 4.0.23 para el almacenamiento masivo de datos (demonio y web).
 
 
 +++Proyecto SICAT+++
 
-Software para demostración de explotación de la red TETRA
-- Wizard para el diseño del módulo BBDD
-- WebService para el módulo BBDD
-- Uso de MySQL para el módulo BBDD
-- Módulo Terminal (emulación de un terminal TETRA)
-- Módulo BBDD (aplicación dinámica definida mediante Wizard)
-- Módulo GIS (programación usando SDK's de TomTom para GPS de red)
+Software de demostración del funcionamiento de la red TETRA:
+- Asistente para el diseño del módulo de base de datos.
+- Servicio web para el módulo de base de datos.
+- Uso de MySQL en el módulo de base de datos.
+- Módulo Terminal (emulación de un terminal TETRA).
+- Módulo de base de datos (aplicación dinámica definida mediante el asistente).
+- Módulo GIS (programación con los SDK de TomTom para los GPS de la red).
 
 
 +++Migración de aplicaciones para BAMESA+++
 
-Desarrollo de software para migrar aplicaciones de Portal a PHP
-- Programación de mantenimientos de tablas
-- Generación de reports de varios tipos: listados, gráficos, calendarios
-- Conversión de trigger's a código PHP
-- Uso de AJAX para crear filtros dinámicos
-- Importación y exportación de todos los filtros
-- Uso del SGBD ORACLE
+Desarrollo de software para migrar aplicaciones de Portal a PHP:
+- Desarrollo de funciones de mantenimiento de tablas.
+- Generación de informes de varios tipos: listados, gráficos y calendarios.
+- Conversión de triggers a código PHP.
+- Uso de AJAX para crear filtros dinámicos.
+- Importación y exportación de todos los filtros.
+- Uso del SGBD Oracle.
 
 
 ++Institut d’Estudis Espacials de Catalunya (2001-2005)++
@@ -718,12 +726,12 @@ Desarrollo de software para migrar aplicaciones de Portal a PHP
 
 +++Proyecto REALTIME (COST716)+++
 
-Automatización de procesos para el cálculo del Zenith Total Delay
-- Shell scripts usando tcsh, tcl/tk, etc...
-- Descarga en tiempo real de datos usando protocolos FTP, HTTP, SSH
-- Generación de 'reports' usando tecnologías WEB y LaTeX.
+Automatización de procesos para el cálculo del Zenith Total Delay:
+- Shell scripts con tcsh, Tcl/Tk, etc.
+- Descarga de datos en tiempo real mediante FTP, HTTP y SSH.
+- Generación de informes mediante tecnologías web y LaTeX.
 - Gestión de procesos sobre el kernel de Linux.
-- Detección de bugs en el sistema de ficheros de Solaris 2.6
+- Detección de bugs en el sistema de ficheros de Solaris 2.6.
 
 
 [images/proyecto_realtime_cost716x1.jpg]
@@ -732,38 +740,38 @@ Automatización de procesos para el cálculo del Zenith Total Delay
 
 +++Proyectos DD_RCVR y LOTTOS+++
 
-Software para procesado masivo de datos usando shell scripts
-- Interfaces gráficas para uso científico
+Procesamiento masivo de datos mediante scripts de shell:
+- Interfaces gráficas para uso científico.
 
 
 +++Proyecto GRAC-II+++
 
-Software para calibración del un altimetro del satelite ENVISAT
-- Interface gráfica para uso del personal de procesado de datos
-- Sistema de transferencia de datos automatizado con el ICM
+Software para la calibración del altímetro del satélite ENVISAT:
+- Interfaz gráfica para el personal de procesamiento de datos.
+- Sistema de transferencia automática de datos con el ICM.
 
 
 +++Intranet del grupo ESTD/IEEC+++
 
-Especificación e implementación del portal online:
-- Usando tecnologías WEB como PHP
-- Autentificación de usuarios
-- Uso de protocolos seguros (SSL) sobre apache
-- Acceso a datos con MySQL y PostgreSQL
+Especificación e implementación del portal en línea:
+- Uso de tecnologías web como PHP.
+- Autenticación de usuarios.
+- Uso de protocolos seguros (SSL) sobre Apache.
+- Acceso a datos con MySQL y PostgreSQL.
 
 
 +++Proyectos GOLD_RTR (PARIS) y MDPP3 (SMOS)+++
 
-Programación en entornos ALTERA:
+Programación en entornos Altera:
 - Comunicaciones con receptores GPS (Novatel, Ashtech).
-- Software y hardware para placas de desarrollo ALTERA
-- Sistemas multiprocesadores y aplicaciones RealTime.
-- Especificación de uP's NIOS2 de ALTERA
-- Software para GNU/Linux en C y GTK
-- Desarrollo de protocolos de comunicación sobre UDP/IP
-- Transmisión de datos en tiempo real
-- Recepción y salvado de datos en tiempo real (12 Mbytes/seg)
-- Sistema de monitorización gráfico en tiempo real
+- Software y hardware para placas de desarrollo Altera.
+- Sistemas multiprocesadores y aplicaciones en tiempo real.
+- Especificación de microprocesadores Nios II de Altera.
+- Software para GNU/Linux en C y GTK.
+- Desarrollo de protocolos de comunicación sobre UDP/IP.
+- Transmisión de datos en tiempo real.
+- Recepción y almacenamiento de datos en tiempo real (12 MB/s).
+- Sistema gráfico de monitorización en tiempo real.
 
 
 [images/proyectos_gold_rtr_paris_mdpp3_smos1.jpg]
@@ -777,14 +785,12 @@ Programación en entornos ALTERA:
 [experience]
 
 
-La protección de las comunicaciones de red incluía el uso de SSL.
++++SIGMA, Sistema Informàtic de Gestió i Modelització Acústica+++
 
-+++SIGMA, Sistema Informàtic de Gestio i Modelització Acústica+++
-
-Proyecto de una aplicación con entorno gráfico para el cálculo de los niveles de contaminación acústica:
-- Desarrollar un interfaz gráfico fácil e intuitivo, en Visual Basic, que proporcione al usuario todo los elementos necesarios para poder generar la entrada de datos al modelo.
-- Desarrollar un conjunto de librerías programadas en Visual C++ para proporcionar toda la potencia de cálculo y velocidad que sólo C puede ofrecer.
-- Para llevar a cabo las simulaciones topográficas y obtener un modelo de datos válido para el modelo de cálculo, se implementaron mecanismos de representación 3D mediante triangulación de Delaunay e interpolación con spline cúbica.
+Aplicación gráfica para calcular los niveles de contaminación acústica:
+- Desarrollo de una interfaz gráfica sencilla e intuitiva en Visual Basic para introducir los datos del modelo.
+- Desarrollo de librerías en Visual C++ para acelerar los cálculos.
+- Modelado del terreno en 3D mediante triangulación de Delaunay e interpolación con splines cúbicos para obtener los datos de las simulaciones topográficas.
 
 
 [images/sigma_sistema_informatic_gestio_modelitzacio_acustica1.jpg]
@@ -793,10 +799,10 @@ Proyecto de una aplicación con entorno gráfico para el cálculo de los niveles
 
 +++NivAval, Nivell d’Avaluació Lar+++
 
-Proyecto para evaluar los resultados de las campañas de adquisición de niveles acústicos mediante sonómetros:
-- Desarrollar un interfaz gráfico usando Visual Basic para la entrada de datos.
-- Implementar el modelo definido en la ley 16/2002 de protección contra la contaminación acústica.
-- Generación de informes en formato texto y gráficas que resaltan el estudio de campo entrado con lo establecido en cada caso por la ley acústica.
+Evaluación de los resultados de las campañas de medición de niveles acústicos con sonómetros:
+- Desarrollo de una interfaz gráfica en Visual Basic para la entrada de datos.
+- Implementación del modelo definido en la Ley 16/2002 de protección contra la contaminación acústica.
+- Generación de informes con textos y gráficos para comparar las mediciones de campo con los criterios legales aplicables.
 
 
 [images/nivaval_nivell_avaluacio_lar1.jpg]
