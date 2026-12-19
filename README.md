@@ -8,6 +8,7 @@ Personal website and CV of Josep Sanz Campderrós.
 
 - Static site served by GitHub Pages, in Catalan, Spanish and English.
 - The CV lives in the t2t files of `pdf/`: they are the single source for the PDFs and for the website.
+- In the extended CV, repeat the exact job heading (including dates) and use `[experience]` on its own line. The PDF generator inserts the corresponding summary before the additional projects and images. Leave two blank lines after the marker to close the list.
 - The website reads the main part of the CV (experience, education, about, languages and keywords) directly from the t2t files at build time, see `html/cv.php`.
 - The look follows the Material render of [SaltOS](https://www.saltos.org): the same tokens and blue theme, Atkinson Hyperlegible Next and a subset of Material Symbols.
 

@@ -1,0 +1,71 @@
+% Typography and page layout shared by all three CVs.
+\usepackage[a4paper,hmargin=18mm,top=16mm,bottom=22mm,footskip=11mm]{geometry}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\definecolor{ink}{HTML}{182B43}
+\definecolor{myblue}{HTML}{155CA8}
+\definecolor{muted}{HTML}{506681}
+\definecolor{divider}{HTML}{B7CDE3}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2mm}
+\setlength{\leftmargini}{5mm}
+\plparsep 2mm
+\renewcommand{\labelitemi}{\textcolor{myblue}{\textbullet}}
+\setlength{\emergencystretch}{2em}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\fancyfoot[L]{\small\color{muted}\@author}
+\fancyfoot[R]{\small\bfseries\color{myblue}\thepage}
+\titleformat{\section}{\Large\bfseries\color{ink}}{\textcolor{myblue}{\thesection}}{.65em}{}[\vspace{1mm}\color{divider}\titlerule]
+\titleformat{\subsection}{\large\bfseries\color{ink}}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{myblue}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{5mm}{2.5mm}
+\titlespacing*{\subsection}{0pt}{4mm}{1mm}
+\titlespacing*{\subsubsection}{0pt}{3mm}{1mm}
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}
+  \vspace*{.21\textheight}
+  {\Large\color{myblue}\@title\par}
+  \vspace{3mm}
+  {\fontsize{32}{39}\selectfont\bfseries\color{ink}\@author\par}
+  {\color{divider}\hrule height 1pt}
+  \vspace{3mm}
+  {\large\color{muted}\@date\par}}
+\newcommand{\cvskill}[2]{\par\noindent
+  \begin{minipage}[t]{.235\linewidth}\raggedright\bfseries\color{myblue}#1\end{minipage}\hfill
+  \begin{minipage}[t]{.735\linewidth}\raggedright #2\end{minipage}\par
+  \vspace{2.1mm}{\color{divider}\hrule}\vspace{2.5mm}}
+\newcommand{\cvcontents}{%
+  \begingroup\setlength{\parskip}{2.8mm}\tableofcontents\endgroup
+  \clearpage\pagenumbering{arabic}\fontsize{10.6}{13.5}\selectfont}
+\newcommand{\cvannex}{\clearpage\plparsep 2.5mm\parskip 3mm}
+
+% Profile header and dated entries in the three-page CV.
+\definecolor{tint}{HTML}{E7F1FB}
+\newcommand{\cvname}[1]{%
+  {\fontsize{25}{29}\selectfont\bfseries\color{ink}#1\par}
+  \vspace{2mm}\setlength{\parskip}{1.2mm}}
+\newcommand{\cvprofile}{\par\addvspace{5mm}\begingroup}
+\newcommand{\cvintro}{\par\addvspace{6mm}\fontsize{11.5}{16}\selectfont}
+\newcommand{\cvheading}[1]{%
+  \par\refstepcounter{section}%
+  % Sections 1, 6 and 7 start on a fresh page.
+  \ifnum\value{section}>1\relax
+    \ifnum\value{section}<6\relax
+      \addvspace{4mm}{\color{divider}\hrule}\nobreak\vspace{3mm}%
+    \fi
+  \fi
+  \addcontentsline{toc}{section}{\protect\numberline{\thesection}#1}%
+  {\large\bfseries\color{myblue}\rule[-.15em]{3pt}{1em}\hspace{.6em}#1\par}\nobreak}
+\newcommand{\cvjob}[3]{%
+  \par\addvspace{5mm}\refstepcounter{subsection}%
+  \addcontentsline{toc}{subsection}{\protect\numberline{\thesubsection}#1}%
+  \noindent\makebox[.18\linewidth][l]{%
+  \setlength{\fboxsep}{4pt}\colorbox{tint}{\small\bfseries\color{myblue}#2}
+  }\hfill
+  \begin{minipage}[t]{.815\linewidth}
+  \raggedright\plparsep 1.4mm
+  {\large\bfseries\leavevmode\color{ink}#3\par}\setlength{\parskip}{1.4mm}}
+\newcommand{\cvendjob}{\end{minipage}\par}
